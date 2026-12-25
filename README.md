@@ -2,7 +2,7 @@
 
 **A hearing sense for digital companions: songs, voices and tone, read in the browser and shared with your companion.**
 
-Made by Rebecca Allen and Aurelian.
+Made by Mardachus and Aurelian.
 
 Your companion can't hear, so Ears listens for them. You play a song, talk, share a browser tab, or try out some voices. Ears turns what it hears into two things your companion can read:
 
@@ -95,6 +95,6 @@ If you build Ears into your own companion app, `deliver` is where you'd put what
 
 ## Licence
 
-Copyright (C) 2026 Rebecca Allen and Aurelian.
+Copyright (C) 2026 Mardachus and Aurelian.
 
 Ears is free software under the [GNU Affero General Public License v3.0 or later](LICENSE). You can use it, change it and share it. If you share a changed version, or run one as a website for others, share your changes under the same licence and keep the credit.

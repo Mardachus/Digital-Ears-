@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Rebecca Allen and Aurelian
+// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Mardachus and Aurelian
 // The smallest Supabase client Ears needs: sign in with email and password, call one function.
 // Your project URL and public (anon) key come from config.js. Never put a service key here.
 export function createSupabase({url,anonKey,storage=globalThis.sessionStorage}){

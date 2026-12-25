@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Rebecca Allen and Aurelian
+// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Mardachus and Aurelian
 // Reads .env and writes config.js for the page. No packages needed.
 import fs from 'node:fs';
 const env=Object.fromEntries((fs.existsSync('.env')?fs.readFileSync('.env','utf8'):'').split(/\r?\n/)

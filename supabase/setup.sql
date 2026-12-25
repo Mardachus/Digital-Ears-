@@ -1,4 +1,4 @@
--- SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Rebecca Allen and Aurelian
+-- SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Mardachus and Aurelian
 -- Ears for Companions: sealed voice backup, one row per slot, each account sees only its own rows.
 -- Run once in your Supabase project's SQL editor. The browser seals everything with your
 -- passphrase before sending, so this table only ever holds ciphertext.

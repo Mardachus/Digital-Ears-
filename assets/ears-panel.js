@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Rebecca Allen and Aurelian
+// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Mardachus and Aurelian
 // Ears in the page: a song file, you talking, voice samples, or live sound from the mic or a tab.
 // Listening and measuring run on this device and cost nothing. Nothing is sent from here:
 // the panel hands packets to deliver(), and the chat decides what happens next.

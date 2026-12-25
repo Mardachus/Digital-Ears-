@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Rebecca Allen and Aurelian
+// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Mardachus and Aurelian
 // Ears for Companions: the page around the Ears panel. Names, the voice lock, the optional
 // Supabase backup, and the "For your companion" tray you copy from into your companion's chat.
 import {createEarsPanel} from './ears-panel.js';

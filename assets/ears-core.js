@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Rebecca Allen and Aurelian
+// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Mardachus and Aurelian
 // Ears: turns sound into a picture and words your companion can read.
 // Everything here is plain arithmetic on samples. Nothing leaves the page, and nothing is stored here.
 // The panel (ears-panel.js) feeds it samples from a file, the mic or a shared tab.
