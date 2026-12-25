@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Rebecca Allen and Aurelian
+// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Mardachus and Aurelian
 // A passphrase lock for voice data. Each sealed packet carries its own salt, so a backup can be
 // opened on another device with the same passphrase. AES-GCM, key from PBKDF2-SHA-256.
 const enc=new TextEncoder(),dec=new TextDecoder();

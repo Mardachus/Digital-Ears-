@@ -10,7 +10,7 @@ test('the copy holds no keys, no real project address and no private names',()=>
     const s=fs.readFileSync(f,'utf8');
     assert.doesNotMatch(s,/eyJ[A-Za-z0-9_-]{20,}\./,f+' has something that looks like a key');
     assert.doesNotMatch(s,/https:\/\/(?!your-project-ref)[a-z0-9]{20}\.supabase\.co/,f+' names a real Supabase project');
-    assert.doesNotMatch(s,/Rebecca(?! Allen and Aurelian)|Aure\b/,f+" mentions a name outside the credit line");
+    assert.doesNotMatch(s,/Rebecca|Aure\b/,f+" mentions a name outside the credit line");
   }
 });
 

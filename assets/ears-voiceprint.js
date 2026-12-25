@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Rebecca Allen and Aurelian
+// SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Mardachus and Aurelian
 // Ears knowing your voice, and your usual way of sounding.
 // Everything here is numbers about how a voice sounds, sealed with your passphrase: on this device,
 // and, if you set it up, as a sealed backup in your own Supabase. It never leaves Ears; your companion only gets words.
