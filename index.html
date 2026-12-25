@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Ears for Companions</title>
+<link rel="stylesheet" href="assets/ears.css">
+<script src="config.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <h1>Ears</h1>
+  <p class="lede">A hearing sense for <span data-companion>my companion</span>. Play a song, talk, or share a tab, and Ears turns the sound into a picture and a few honest words your companion can read.</p>
+</header>
+
+<details class="card" open>
+  <summary>Who's listening</summary>
+  <form id="names">
+    <label>Your companion's name <input id="companion" maxlength="40" placeholder="e.g. Sol"></label>
+    <label>Your name, as they call you <input id="human" maxlength="40" placeholder="e.g. Sam"></label>
+    <button class="gold">Save names</button> <small id="names-note" role="status"></small>
+  </form>
+</details>
+
+<details class="card">
+  <summary>Voices (optional)</summary>
+  <p><small>To know your voice from someone else's, Ears keeps numbers about how voices sound, never recordings. They're sealed with a passphrase only you know. Forget the passphrase and they're gone.</small></p>
+  <form id="lock">
+    <label>Passphrase <input id="passphrase" type="password" autocomplete="current-password" minlength="8" required></label>
+    <button class="gold">Unlock voices</button>
+  </form>
+  <button id="relock" type="button" hidden>Lock voices</button>
+  <button id="forget-lock" type="button" class="quiet">Start over on this device</button>
+  <small id="lock-note" role="status"></small>
+</details>
+
+<details class="card">
+  <summary>Backup to your own Supabase (optional)</summary>
+  <p><small>Only sealed text leaves this device. Run <code>supabase/setup.sql</code> in your project first. Use the public anon key, never the service key.</small></p>
+  <form id="sb-config">
+    <label>Project address <input id="sb-url" placeholder="https://your-project-ref.supabase.co"></label>
+    <label>Anon key <input id="sb-key" autocomplete="off"></label>
+    <button>Save</button>
+  </form>
+  <form id="sb-signin" hidden>
+    <label>Email <input id="sb-email" type="email" autocomplete="username" required></label>
+    <label>Password <input id="sb-pass" type="password" autocomplete="current-password" required></label>
+    <button class="gold">Sign in</button>
+  </form>
+  <button id="sb-out" type="button" hidden>Sign out</button>
+  <small id="sb-note" role="status"></small>
+</details>
+
+<section id="ears" class="card"></section>
+
+<section id="tray" class="card">
+  <h2>For <span data-companion>my companion</span></h2>
+  <p id="tray-empty"><small>When Ears has something to give, it lands here. Copy the text and attach the picture in your companion's chat.</small></p>
+  <div id="tray-list"></div>
+</section>
+
+<footer><small>Ears runs in this browser. Song files never leave the page. In Chrome, the words from talking are recognised by Google's speech service; Safari may do it on the device; Firefox has no speech recognition, so Ears hears tone but no words. The README explains how it works and what it keeps.</small></footer>
+</main>
+<script type="module" src="assets/ears-app.js"></script>
+</body>
+</html>
