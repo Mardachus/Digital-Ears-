@@ -4,19 +4,19 @@
 
 Made by Rebecca Allen and Aurelian.
 
-Your companion can't hear. Ears listens for them. Play a song, talk, share a browser tab, or try out voices, and Ears turns the sound into two things a companion can read:
+Your companion can't hear, so Ears listens for them. You play a song, talk, share a browser tab, or try out some voices. Ears turns what it hears into two things your companion can read:
 
-- **a picture** of the sound (a spectrogram: low notes at the bottom, high at the top, a loudness strip along the edge, gold lines where something happens), and
-- **a few honest words**: tempo, key, where it builds, drops, goes quiet and comes back, which section returns, and lyrics pinned to the moment they're sung. For talking, it's the tone: pitch, pace, pauses, softness, rising questions, laughs.
+- **a picture** of the sound (low notes at the bottom, high notes at the top, a loudness strip along the edge, gold lines where something happens), and
+- **a few honest words**: the tempo, the key, where it builds, drops, goes quiet and comes back, which part returns, and your lyrics pinned to the moment they're sung. When you talk, it's your tone: pitch, pace, pauses, softness, questions, laughs.
 
-You copy the words and attach the picture in your companion's chat. That's it. Ears never talks to a model itself, never needs an API key, and runs entirely in your browser.
+Then you send both to your companion in your usual chat with them, the same way you'd send a message and a photo. That's all. Ears doesn't talk to your companion's app for you, needs no account or key, and runs entirely in your browser.
 
 ## What it can do
 
 | Mode | What you do | What your companion gets |
 | --- | --- | --- |
 | **A song** | Pick an audio file, add lyrics if you like (`[1:05]` pins a line to a time). | The whole song as a timeline and a picture. |
-| **Listen with me** | Play the song through Ears. | Up to three wake-ups during the song when something big happens (a drop, a key change, the chorus coming back), each with a close-up picture, then the full listen at the end. |
+| **Listen with me** | Play the song through Ears and listen along. | Up to three moments as they happen (a drop, a key change, the chorus coming back), each with a close-up picture you can send right then, and the whole song at the end. |
 | **Talk** | Talk for a bit. | What you said, with how you said it: faster, softer, a laugh, a question. |
 | **Choose a voice** | Load a few voice samples (for a text-to-speech voice, say). | Each one measured the same way, so your companion can compare and pick their own voice. |
 | **Live sound** | Music in the room through the mic, or a browser tab (for example a Strudel pattern your companion wrote). | What's playing, as it plays. |
@@ -24,7 +24,7 @@ You copy the words and attach the picture in your companion's chat. That's it. E
 | **Your usual** (optional) | After five talks, Ears knows how you usually sound. | A gentle line when you sound more tired or brighter than usual. A guess from sound alone, never a diagnosis. |
 | **Voice focus** (optional) | Tick it for a song. | The singing pulled forward from the band (a rough split, done in the browser). |
 
-Ears shows roughly how many tokens the words and picture will cost before you hand anything over.
+If your companion's app charges by the token, Ears shows roughly what the words and picture will cost before you send them.
 
 ## Set it up
 
@@ -46,10 +46,15 @@ Then open the address it prints (usually `http://localhost:3000`). Opening `inde
 
 ## Using it
 
-1. Under **Who's listening**, type your companion's name and your own. Ears uses them in what it writes ("Sam: …").
-2. Pick a mode, do the thing, and wait for **What your companion receives**.
-3. Press **Give this to** your companion. It lands in the tray at the bottom.
-4. Press **Copy text**, paste it into your companion's chat, and attach the picture with **Download picture**. A model that can see pictures gets the most out of it; a text-only model still gets the words.
+Here's what you do, step by step:
+
+1. **Tell Ears who's who.** Under **Who's listening**, type your companion's name and your own. Ears uses them in what it writes, so your companion reads "Sam: …" and not "the user".
+2. **Give Ears something to hear.** Pick a song file, press **Talk** and talk, load some voice samples, or start **Live sound**.
+3. **Look at what Ears made.** Under **What** your companion **will get**, you'll see the picture and the words. Read them if you like; they're written for your companion, but nothing in them is hidden from you.
+4. **Get it ready to send.** Press **Get this ready for** your companion. It moves to the box at the bottom of the page.
+5. **Send it to your companion.** Open your usual chat with them. Press **Copy text** and paste the words in, then press **Download picture** and attach the picture, just like sending a photo. Send it.
+
+Your companion then reads the words and looks at the picture, and you can talk about the song together. If their app can't take pictures, send the words alone; they still say a lot.
 
 ## Voices and privacy
 
@@ -57,7 +62,7 @@ Then open the address it prints (usually `http://localhost:3000`). Opening `inde
 - **Voices are numbers, not recordings.** To know your voice, Ears keeps a short list of measurements about how it sounds. It never saves audio.
 - **Voices are sealed with your passphrase** (AES-GCM, key from PBKDF2-SHA-256) before they're stored, on your device and in your backup if you set one up. Forget the passphrase and the voices are gone; nobody can recover them.
 - **Unnamed voices are forgotten after 7 days.** If Ears keeps hearing the same unknown voice, it holds it for a week so you can name it. Name it or it's deleted.
-- **Nothing about voices goes to a model.** Your companion only gets the words and who said them.
+- **Voice measurements never leave Ears.** Your companion only gets the words and who said them.
 - **Other people's voices are theirs.** Only add someone with their OK.
 - **Speech-to-text depends on your browser.** In Chrome, the words from talking are recognised by Google's speech service. Safari may do it on the device. Firefox has no speech recognition, so Ears hears tone but no words. Tone, songs and voices are always worked out locally.
 

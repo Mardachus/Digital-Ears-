@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Rebecca Allen and Aurelian
 // Ears knowing your voice, and your usual way of sounding.
 // Everything here is numbers about how a voice sounds, sealed with your passphrase: on this device,
-// and, if you set it up, as a sealed backup in your own Supabase. It is never sent to a model.
+// and, if you set it up, as a sealed backup in your own Supabase. It never leaves Ears; your companion only gets words.
 // Your companion only ever gets words like "this is you" or "sounds more tired than their usual".
 // Other voices are learned only when you name them, with their OK. Anyone else is "someone else".
 import {median,who} from './ears-core.js';

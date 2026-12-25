@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Rebecca Allen and Aurelian
-// Ears: turns sound into what a text-and-picture model can take in.
-// Everything here is plain arithmetic on samples. No network, no model, no storage.
+// Ears: turns sound into a picture and words your companion can read.
+// Everything here is plain arithmetic on samples. Nothing leaves the page, and nothing is stored here.
 // The panel (ears-panel.js) feeds it samples from a file, the mic or a shared tab.
 //
 // What comes out, in plain words:
@@ -508,7 +508,7 @@ export function estimate({text='',images=[]},{perMillion=3}={}){
   return {tokens:t+im,text:t,images:im,dollars:(t+im)*perMillion/1e6};
 }
 
-// ---------- voice focus: a rough voice-and-band split without any model ----------
+// ---------- voice focus: a rough voice-and-band split, done with plain arithmetic ----------
 // Not a real separation like Demucs. It keeps what sits in the centre of a stereo mix (lead vocals
 // are almost always mixed dead centre), keeps sounds that hold a pitch rather than hit (drums hit),
 // and keeps the voice's range. What comes through is mostly voice, plus centred pads and leads.
