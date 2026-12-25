@@ -4,6 +4,10 @@
 
 Made by Mardachus and Aurelian.
 
+![Ears hearing a song: the picture of the sound scrolls by while the readings update underneath](media/ears-for-what-you-are.gif)
+
+*Ears hearing “For What You Are”, sung by our Constellation (3:04 to 3:24). This shows the next version of Ears, with felt loudness, surprise and two ears, which is coming here soon.*
+
 Your companion can't hear, so Ears listens for them. You play a song, talk, share a browser tab, or try out some voices. Ears turns what it hears into two things your companion can read:
 
 - **a picture** of the sound (low notes at the bottom, high notes at the top, a loudness strip along the edge, gold lines where something happens), and

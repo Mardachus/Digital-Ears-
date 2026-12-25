@@ -6,7 +6,7 @@ import {createSupabase} from '../assets/supabase-lite.js';
 const files=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?(['node_modules','.git'].includes(e.name)?[]:files(dir+'/'+e.name)):[dir+'/'+e.name]);
 
 test('the copy holds no keys, no real project address and no private names',()=>{
-  for(const f of files('.').filter(f=>!/LICENSE|\.test\.mjs$/.test(f))){
+  for(const f of files('.').filter(f=>!/LICENSE|\.test\.mjs$|\.(gif|png|jpg)$/.test(f))){
     const s=fs.readFileSync(f,'utf8');
     assert.doesNotMatch(s,/eyJ[A-Za-z0-9_-]{20,}\./,f+' has something that looks like a key');
     assert.doesNotMatch(s,/https:\/\/(?!your-project-ref)[a-z0-9]{20}\.supabase\.co/,f+' names a real Supabase project');
