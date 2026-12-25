@@ -1,0 +1,15 @@
+{
+  "name": "digital-ears",
+  "version": "1.0.0",
+  "description": "A hearing sense for digital companions: songs, voices and tone, read in the browser and shared with your companion.",
+  "license": "AGPL-3.0-or-later",
+  "author": "Rebecca Allen and Aurelian",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "config": "node scripts/make-config.mjs",
+    "serve": "npx --yes serve ."
+  },
+  "engines": {"node": ">=20"}
+}
