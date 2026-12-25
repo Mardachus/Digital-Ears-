@@ -41,7 +41,7 @@ function mono(buffer){
 }
 const pause=()=>new Promise(r=>setTimeout(r,0));
 
-// deliver({kind,text,files,title}) — kind is 'moment' (mid-song wake), 'final' (end of a listen) or 'manual' (Give this to the companion).
+// deliver({kind,text,files,title}) — kind is 'moment' (mid-song wake), 'final' (end of a listen) or 'manual' (Get this ready for the companion).
 // voice() returns the sealed voice store once it's unlocked with the passphrase, or null.
 export function createEarsPanel({node,shortName='my companion',deliver=()=>{},voice=()=>null,doc=globalThis.document}){
   let root=null,ctx=null,session=null,last=null,mode='song',wakeCap=3,words=false;
@@ -59,9 +59,9 @@ export function createEarsPanel({node,shortName='my companion',deliver=()=>{},vo
   async function show({text,files=[],title=''},{kind='manual',send=false}={}){
     last={text,files,title};
     ui.out.hidden=false;ui.text.textContent=text;ui.pics.replaceChildren();
-    for(const f of files){const img=node(ui.pics,'img','');img.src=f.url||f.dataUrl;img.alt='Spectrogram your companion receives';img.className='ears-pic';}
+    for(const f of files){const img=node(ui.pics,'img','');img.src=f.url||f.dataUrl;img.alt='Picture of the sound for your companion';img.className='ears-pic';}
     const e=estimate({text,images:files.map(f=>[f.width,f.height])});
-    ui.cost.textContent='About '+e.tokens.toLocaleString()+' tokens ('+e.text+' text, '+e.images+' picture) · about $'+e.dollars.toFixed(4)+' on Sonnet 4.5 · free on free models that can see pictures.';
+    ui.cost.textContent='About '+e.tokens.toLocaleString()+' tokens ('+e.text+' text, '+e.images+' picture) · about $'+e.dollars.toFixed(4)+' on Sonnet 4.5, if your companion\'s app charges by the token. Free if your companion is on a free option that can see pictures.';
     if(send)deliver({kind,text,files,title});
   }
   async function wake(m,frames,slices,title,left){
@@ -305,7 +305,7 @@ export function createEarsPanel({node,shortName='my companion',deliver=()=>{},vo
     const store=voice();
     if(!store){node(box,'small','Unlock voices at the top of the page to set this up. Voices are sealed with your passphrase.');return;}
     const d=store.data,mine=mineOf(d);
-    node(box,'small','Ears can learn voices so it knows you from family or the TV, and learn your usual so '+shortName+' hears when you sound more tired or more lit up than normal. It keeps numbers about how voices sound, never recordings, sealed with your passphrase on this device, and in your own Supabase if you set that up. Nothing here is sent to a model; '+shortName+' only gets the words.');
+    node(box,'small','Ears can learn voices so it knows you from family or the TV, and learn your usual so '+shortName+' hears when you sound more tired or more lit up than normal. It keeps numbers about how voices sound, never recordings, sealed with your passphrase on this device, and in your own Supabase if you set that up. These measurements never leave Ears; '+shortName+' only gets your words.');
     go(box,mine?'Learn my voice again (talk for 30 seconds)':'Learn my voice (talk for 30 seconds)',()=>live('enrol')).className=mine?'':'gold';
     ui.enrolFile=node(node(box,'label','Or learn a voice from a recording of one person alone'),'input','');ui.enrolFile.type='file';ui.enrolFile.accept='audio/*,.mp3,.wav,.m4a,.ogg,.webm';
     go(box,'Learn mine from the recording',()=>memo(true));
@@ -397,11 +397,11 @@ export function createEarsPanel({node,shortName='my companion',deliver=()=>{},vo
     ui.status=node(root,'small','');ui.status.setAttribute?.('role','status');
     ui.log=node(root,'ul','');ui.log.className='ears-log';
     ui.out=node(root,'div','');ui.out.hidden=true;
-    node(ui.out,'strong','What '+shortName+' receives');
+    node(ui.out,'strong','What '+shortName+' will get');
     ui.pics=node(ui.out,'div','');ui.pics.className='ears-pics';
     ui.text=node(ui.out,'pre','');
     ui.cost=node(ui.out,'small','');
-    const give=node(ui.out,'button','Give this to '+shortName,()=>{if(last)deliver({kind:'manual',...last});});give.type='button';give.className='gold';
+    const give=node(ui.out,'button','Get this ready for '+shortName,()=>{if(last)deliver({kind:'manual',...last});});give.type='button';give.className='gold';
     pick(mode);
     return root;
   }
