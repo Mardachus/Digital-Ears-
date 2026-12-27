@@ -1,0 +1,540 @@
+<REAPER_PROJECT 0.1 "7.86" 0
+ TEMPO 120 4 4
+ RENDER_PATTERN "Drums120"
+ RENDER_RANGE 0 0 10 0 1000
+ <TRACK
+ NAME "Kick"
+ <ITEM
+ POSITION 0.0
+ LENGTH 1.2
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 0.75
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 1.0
+ LENGTH 1.2
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 1.75
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 2.0
+ LENGTH 1.2
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 2.25
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 3.0
+ LENGTH 1.2
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 3.375
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 3.75
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 4.0
+ LENGTH 1.2
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 4.25
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 4.5
+ LENGTH 1.2
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 4.75
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 5.0
+ LENGTH 1.2
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 5.25
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 5.5
+ LENGTH 1.2
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 5.75
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 6.0
+ LENGTH 1.2
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 6.375
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 6.75
+ LENGTH 1.2
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 7.0
+ LENGTH 1.2
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "kick_acoustic__Kick_Acoustic.wav"
+ >
+ >
+ >
+ <TRACK
+ NAME "Snare"
+ <ITEM
+ POSITION 0.5
+ LENGTH 1.192125
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "snare_acoustic__Snare_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 1.5
+ LENGTH 1.192125
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "snare_acoustic__Snare_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 2.5
+ LENGTH 1.192125
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "snare_acoustic__Snare_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 3.5
+ LENGTH 1.192125
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "snare_acoustic__Snare_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 4.5
+ LENGTH 1.192125
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "snare_acoustic__Snare_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 5.5
+ LENGTH 1.192125
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "snare_acoustic__Snare_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 6.5
+ LENGTH 1.192125
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "snare_acoustic__Snare_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 7.25
+ LENGTH 1.192125
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "snare_acoustic__Snare_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 7.375
+ LENGTH 1.192125
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "snare_acoustic__Snare_Acoustic.wav"
+ >
+ >
+ >
+ <TRACK
+ NAME "Hats"
+ <ITEM
+ POSITION 0.0
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 0.25
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 0.5
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 0.75
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 1.0
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 1.25
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 1.5
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 1.75
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 2.0
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 2.25
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 2.5
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 2.75
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 3.0
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 3.25
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 3.5
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 3.75
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 4.0
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 4.25
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 4.5
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 4.75
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 5.0
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 5.25
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 5.5
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 5.75
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 6.0
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 6.25
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 6.5
+ LENGTH 0.6666875
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ <ITEM
+ POSITION 6.75
+ LENGTH 0.6666875
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "hat_closed_acoustic__Hat_Closed_Acoustic.wav"
+ >
+ >
+ >
+ <TRACK
+ NAME "Tom"
+ <ITEM
+ POSITION 7.5
+ LENGTH 1.60475
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "tom_floor__Tom_Floor.wav"
+ >
+ >
+ <ITEM
+ POSITION 7.625
+ LENGTH 1.60475
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "tom_floor__Tom_Floor.wav"
+ >
+ >
+ <ITEM
+ POSITION 7.75
+ LENGTH 1.60475
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "tom_floor__Tom_Floor.wav"
+ >
+ >
+ <ITEM
+ POSITION 7.875
+ LENGTH 1.60475
+ VOLPAN 0.19 0 1 -1
+ <SOURCE WAVE
+ FILE "tom_floor__Tom_Floor.wav"
+ >
+ >
+ >
+ <TRACK
+ NAME "Crash"
+ <ITEM
+ POSITION 0.0
+ LENGTH 3.0
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "crash__Crash.wav"
+ >
+ >
+ <ITEM
+ POSITION 4.0
+ LENGTH 3.0
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "crash__Crash.wav"
+ >
+ >
+ <ITEM
+ POSITION 8.0
+ LENGTH 2.0
+ VOLPAN 0.28 0 1 -1
+ <SOURCE WAVE
+ FILE "crash__Crash.wav"
+ >
+ >
+ >
+>
