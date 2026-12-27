@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "pack": "37_Busy_Real_Scenes",
+  "curated_by": "Lumen",
+  "clips": [
+    {
+      "file": "audio/kitchen_ambience__473723_3s.wav",
+      "label": "kitchen_ambience",
+      "category": "busy_real_scenes",
+      "source_domain": "field_recording_cc0",
+      "creator": "Joao_Janz",
+      "source_url": "https://freesound.org/people/Joao_Janz/sounds/473723/",
+      "original_filename": "473723_3s.mp3",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_seconds": 10.0,
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "encoding": "PCM_S16LE",
+      "transform": "decoded, resampled 16 kHz mono; excerpt max 10 seconds; no padding or normalization",
+      "label_basis": "source filename and description; not independently listening-verified",
+      "sha256": "8c94bbaa0d48d25f16f07b9bcc3b817b8e0f7082bb50667957a1caeab723fbb6",
+      "start_seconds": 3,
+      "source_audio_url": "https://cdn.freesound.org/previews/473/473723_9961300-hq.mp3",
+      "source_group": "https://freesound.org/people/Joao_Janz/sounds/473723/",
+      "source_note": "Public compressed preview; source-described label."
+    },
+    {
+      "file": "audio/kitchen_fizzy_ambience__660477_2s.wav",
+      "label": "kitchen_fizzy_ambience",
+      "category": "busy_real_scenes",
+      "source_domain": "field_recording_cc0",
+      "creator": "lukabea",
+      "source_url": "https://freesound.org/people/lukabea/sounds/660477/",
+      "original_filename": "660477_2s.mp3",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_seconds": 10.0,
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "encoding": "PCM_S16LE",
+      "transform": "decoded, resampled 16 kHz mono; excerpt max 10 seconds; no padding or normalization",
+      "label_basis": "source filename and description; not independently listening-verified",
+      "sha256": "fae715b8f796ab51f06fc92bd1901580598c7dac97e2467468fa9367135c2cc8",
+      "start_seconds": 2,
+      "source_audio_url": "https://cdn.freesound.org/previews/660/660477_2407572-hq.mp3",
+      "source_group": "https://freesound.org/people/lukabea/sounds/660477/",
+      "source_note": "Public compressed preview; source-described label."
+    }
+  ]
+}
