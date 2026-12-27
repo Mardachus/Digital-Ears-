@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "pack": "07_Wind",
+  "curated_by": "Lumen",
+  "clips": [
+    {
+      "file": "audio/wind__wind1.wav",
+      "label": "wind",
+      "category": "wind",
+      "source_domain": "environmental_effect",
+      "creator": "Luke.RUSTLTD",
+      "source_url": "https://opengameart.org/content/wind1",
+      "original_filename": "wind1.wav",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_seconds": 3.0,
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "encoding": "PCM_S16LE",
+      "transform": "resampled to 16 kHz mono; first 3 seconds maximum; no padding or normalization",
+      "label_basis": "source filename/category; not independently listening-verified",
+      "sha256": "89aeb1705fe35f41a9f9bb9b509925b92ada74b6be5d807c1fe3d4e595af8fc7"
+    },
+    {
+      "file": "audio/wind__wind2.wav",
+      "label": "wind",
+      "category": "wind",
+      "source_domain": "environmental_effect",
+      "creator": "Luke.RUSTLTD",
+      "source_url": "https://opengameart.org/content/wind1",
+      "original_filename": "wind2.wav",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_seconds": 3.0,
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "encoding": "PCM_S16LE",
+      "transform": "resampled to 16 kHz mono; first 3 seconds maximum; no padding or normalization",
+      "label_basis": "source filename/category; not independently listening-verified",
+      "sha256": "b9f6ba2cee4553c9143cad10b24d268af749bec4ae41142df561604c4a127377"
+    }
+  ]
+}

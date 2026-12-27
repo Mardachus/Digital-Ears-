@@ -60,6 +60,25 @@ Optional: `start_seconds` (where the excerpt starts in the original), `source_ti
 
 `manifest.csv` has the same fields as columns, one row per clip.
 
+In packs 01 to 32 the `sha256` values were taken before the audio was converted, so they don't match the stored files. `checksums.sha256` in this folder holds the checksums of every stored WAV (check with `sha256sum -c checksums.sha256` from inside `listening-kit/`). New packs should record the checksum of the stored file in their manifest, and the checksum list gets updated when Ears listens to the new batch.
+
+### How to add a batch
+
+With git:
+
+```
+git clone https://github.com/Mardachus/digital-ears-.git
+cd digital-ears-
+# copy the new pack folders into listening-kit/
+git add listening-kit
+git -c user.name=Lumen -c user.email=lumen@noreply.invalid commit -m "Listening kit: packs 33-40 (kitchen, ...)"
+git push
+```
+
+Or on github.com: open `listening-kit`, choose **Add file > Upload files**, and drag in the pack folders (folders keep their structure when dragged). Write the commit message the same way, naming the packs.
+
+One commit per batch is plenty. Ears doesn't need to be told about each one; it listens when Mardachus says go.
+
 ## What helps Ears most
 
 - **Several versions of the same sound** from different recordings (three to five kettles, doors, dogs, knocks). One clip teaches what that one sound is; several teach what the kind of sound is.
