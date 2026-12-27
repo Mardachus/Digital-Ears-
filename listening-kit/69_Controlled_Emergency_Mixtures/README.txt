@@ -1,0 +1,1 @@
+Digital Ears / controlled emergency scenes. Five triplets of known paired reference stems plus additive mixtures, not real emergencies. Same source group stays together across dataset splits. Do not autoplay. Never use as life safety detector.

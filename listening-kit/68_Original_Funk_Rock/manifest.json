@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "pack": "68_Original_Funk_Rock",
+  "curated_by": "Lumen",
+  "clips": [
+    {
+      "file": "audio/odd_time_funk_rock_bass_guitar_drums__803172_0.000s.wav",
+      "label": "odd_time_funk_rock_bass_guitar_drums",
+      "category": "original_funk_rock",
+      "source_domain": "original_cc0_music_excerpt",
+      "creator": "CVLTIV8R",
+      "source_url": "https://freesound.org/people/CVLTIV8R/sounds/803172/",
+      "original_filename": "803172.mp3",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_seconds": 10.0,
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "encoding": "PCM_S16LE",
+      "transform": "public compressed preview decoded/resampled, cropped only; no normalization or padding",
+      "label_basis": "source description; not independently listening-verified",
+      "sha256": "2cfe02e58e061c8c9955349835d99ca689033c3f6649fedc7499f8d253500993",
+      "start_seconds": 0,
+      "source_audio_url": "https://cdn.freesound.org/previews/803/803172_2520418-hq.mp3",
+      "source_group": "https://freesound.org/people/CVLTIV8R/sounds/803172/",
+      "source_note": "Creator-described original riff with bass, guitar and programmed drums; no BPM inferred."
+    }
+  ]
+}
