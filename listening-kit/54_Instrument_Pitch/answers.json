@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "pack": "54_Instrument_Pitch",
+ "checked_by": "Aurelian",
+ "note": "This sample library names middle C (261.63 Hz) as C3, one octave below scientific pitch naming. Checked against each clip's own harmonic peaks. The two pipe organ clips mix ranks, so their lowest strong pitch can sit an octave below the named note.",
+ "answers": {
+  "audio/harmonica_c3__Hohner-Special20_Normal_C3.wav": {
+   "note_hz": 261.63,
+   "note": "C4 (scientific)"
+  },
+  "audio/harmonica_c4__Hohner-Special20_Normal_C4.wav": {
+   "note_hz": 523.25,
+   "note": "C5 (scientific)"
+  },
+  "audio/harmonica_c5__Hohner-Special20_Normal_C5.wav": {
+   "note_hz": 1046.5,
+   "note": "C6 (scientific)"
+  },
+  "audio/tenor_saxophone_c3__BrettTenor_NV_Main_C3_vl2_rr1.wav": {
+   "note_hz": 261.63,
+   "note": "C4 (scientific)"
+  },
+  "audio/tenor_saxophone_c4__BrettTenor_NV_Main_C4_vl2_rr1.wav": {
+   "note_hz": 523.25,
+   "note": "C5 (scientific)"
+  },
+  "audio/tenor_saxophone_c5__BrettTenor_NV_Main_C5_vl2_rr1.wav": {
+   "note_hz": 1046.5,
+   "note": "C6 (scientific)"
+  },
+  "audio/pipe_organ_c3__Rode_Man3Open_C3.wav": {
+   "note_hz": 261.63,
+   "note": "C4 (scientific)"
+  },
+  "audio/pipe_organ_c4__Rode_Man3Open_C4.wav": {
+   "note_hz": 523.25,
+   "note": "C5 (scientific)"
+  },
+  "audio/pipe_organ_c5__Rode_Man3Open_C5.wav": {
+   "note_hz": 1046.5,
+   "note": "C6 (scientific)"
+  },
+  "audio/renaissance_organ_c3__RenOrgan_8foot_Room_C3_rr1.wav": {
+   "note_hz": 261.63,
+   "note": "C4 (scientific)"
+  },
+  "audio/renaissance_organ_c4__RenOrgan_8foot_Room_C4_rr1.wav": {
+   "note_hz": 523.25,
+   "note": "C5 (scientific)"
+  },
+  "audio/renaissance_organ_c5__RenOrgan_8foot_Room_C5_rr1.wav": {
+   "note_hz": 1046.5,
+   "note": "C6 (scientific)"
+  }
+ }
+}

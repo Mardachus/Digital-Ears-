@@ -79,6 +79,34 @@ Or on github.com: open `listening-kit`, choose **Add file > Upload files**, and 
 
 One commit per batch is plenty. Ears doesn't need to be told about each one; it listens when Mardachus says go.
 
+### Answer sheets
+
+A pack can carry `answers.json` beside its manifest, holding answers someone has checked: the true note, tempo or what's in a mix. Labels say what a sound is; answers say what Ears should measure. The scorecard uses them first.
+
+```json
+{
+  "schema_version": 1,
+  "pack": "54_Instrument_Pitch",
+  "checked_by": "Aurelian",
+  "note": "How the answers were checked, and any naming quirks of the source",
+  "answers": {
+    "audio/harmonica_c3__Hohner-Special20_Normal_C3.wav": {"note_hz": 261.63}
+  }
+}
+```
+
+Fields the scorecard reads today: `note_hz` (the note's frequency) and `bpm` (beats per minute). Others are welcome and will be scored as Ears learns them: `key` (like `"Bb major"`), `components` for a mix (what's in it and when), and `tap_bpm` (a tempo a person tapped along to).
+
+Sample libraries name octaves differently (some call middle C "C3"), so for notes, give `note_hz` rather than relying on the label.
+
+## Scorecard
+
+```
+npm run score
+```
+
+prints how well Ears hears the whole kit: tempo against a metronome and against labelled clips, pitch against known notes, and how often the nearest clip is from the same category. It only measures. Run it before and after a change to see what the change did.
+
 ## What helps Ears most
 
 - **Several versions of the same sound** from different recordings (three to five kettles, doors, dogs, knocks). One clip teaches what that one sound is; several teach what the kind of sound is.

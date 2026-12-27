@@ -1,5 +1,5 @@
 DIGITAL EARS — STARTER LISTENING KIT / 02_Doors_Drawers_Locks
-Curated and packaged by Lumen for Rebecca and Aurelian.
+Curated and packaged by Lumen for Mardachus and Aurelian.
 
 10 CC0 sound-effect excerpts. WAV PCM 16-bit, 16 kHz, mono, maximum 3 seconds each.
 Load audio/ and manifest.json; manifest.csv is an equivalent tabular index. Labels are source-derived, not independently listening-verified. These are starter reference/test sounds, not a balanced or validated real-world training dataset. Game/fantasy sounds are explicitly distinguished in source_domain; do not treat them as field recordings. Audio is converted and occasionally shortened without normalization or padding. For independent testing, obtain new recordings from different sources.
