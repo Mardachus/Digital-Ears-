@@ -1,0 +1,2 @@
+DIGITAL EARS — PAIRED LISTENING
+Designed and assembled by Lumen. Five triplets: source A alone, source B alone, A+B. References are intentionally related, aligned at zero, padded to 3 seconds with silence and fixed 0.45 gain, so their integer sample sum is exactly the mixture. CC0 source material. Do not put these or their source recordings into different training and evaluation splits. The English speech and vocal actions were self-released by the individual performers. The music sources are original CC0 recordings. No TV content. All labels source-derived.
