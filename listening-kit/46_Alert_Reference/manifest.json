@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "pack": "46_Alert_Reference",
+  "curated_by": "Lumen",
+  "clips": [
+    {
+      "file": "audio/smoke_detector_chirp__819808_0s.wav",
+      "label": "smoke_detector_chirp",
+      "category": "alert_reference",
+      "source_domain": "field_recording_cc0",
+      "creator": "Bloofrzo",
+      "source_url": "https://freesound.org/people/Bloofrzo/sounds/819808/",
+      "original_filename": "819808_0s.mp3",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_seconds": 1.0199,
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "encoding": "PCM_S16LE",
+      "transform": "decoded, resampled 16 kHz mono; excerpt max 3 seconds; no padding or normalization",
+      "label_basis": "source filename and description; not independently listening-verified",
+      "sha256": "eb926ca3aec4198e227cc17da360a7d75913984245adb1ffe754f0259a647a32",
+      "start_seconds": 0,
+      "source_audio_url": "https://cdn.freesound.org/previews/819/819808_16739153-hq.mp3",
+      "source_group": "https://freesound.org/people/Bloofrzo/sounds/819808/",
+      "source_note": "Public compressed preview; source-described label. Alert examples: only low-volume manual playback, never autoplay."
+    },
+    {
+      "file": "audio/synthetic_smoke_detector_chirp__882930_0s.wav",
+      "label": "synthetic_smoke_detector_chirp",
+      "category": "alert_reference",
+      "source_domain": "synthetic_sound_effect",
+      "creator": "Qvantor",
+      "source_url": "https://freesound.org/people/Qvantor/sounds/882930/",
+      "original_filename": "882930_0s.mp3",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_seconds": 0.745,
+      "sample_rate_hz": 16000,
+      "channels": 1,
+      "encoding": "PCM_S16LE",
+      "transform": "decoded, resampled 16 kHz mono; excerpt max 3 seconds; no padding or normalization",
+      "label_basis": "source filename and description; not independently listening-verified",
+      "sha256": "4c894e6548db0cdcc40bd7834919e677af068624ef857ee1dae9ff15c74b76f9",
+      "start_seconds": 0,
+      "source_audio_url": "https://cdn.freesound.org/previews/882/882930_19512113-hq.mp3",
+      "source_group": "https://freesound.org/people/Qvantor/sounds/882930/",
+      "source_note": "Public compressed preview; source-described label. Alert examples: only low-volume manual playback, never autoplay."
+    }
+  ]
+}
