@@ -169,13 +169,35 @@ export function onsets(frames,sr,hop){
 export function tempo(frames,sr,hop){
   if(frames.length<60)return {bpm:0,confidence:0};
   const f=frames.map(x=>x.flux),m=mean(f),env=f.map(x=>Math.max(0,x-m));
-  const fps=sr/hop;let best={bpm:0,score:-1},zero=env.reduce((s,x)=>s+x*x,0)||1;
-  for(let lag=Math.floor(fps*60/200);lag<=Math.ceil(fps*60/60);lag++){
+  const fps=sr/hop,none={bpm:0,confidence:0};
+  const energy=env.reduce((s,x)=>s+x*x,0);
+  if(!energy||onsets(frames,sr,hop).length<4)return none;
+  // Lumen: measure repetition across several beats. At 44.1 kHz one
+  // frame is 46 ms, too coarse to round a single period to whole frames.
+  const limit=Math.min(env.length-1,Math.ceil(8*fps)+1);
+  const corr=new Float64Array(limit+1);
+  for(let lag=1;lag<=limit;lag++){
     let s=0;for(let i=lag;i<env.length;i++)s+=env[i]*env[i-lag];
-    const bpm=60*fps/lag,w=Math.exp(-0.5*(Math.log2(bpm/120)/0.9)**2),score=s*w/(env.length-lag);
-    if(score>best.score)best={bpm,score,raw:s/(env.length-lag)};
+    corr[lag]=s/energy;
   }
-  return {bpm:Math.round(best.bpm),confidence:clamp(best.raw/(zero/env.length))};
+  let best=0,bpm=0,confidence=0;
+  for(let rate=60;rate<=200;rate++){
+    const period=60*fps/rate;
+    let sum=0,weights=0;
+    for(let beat=1;beat<=8;beat++){
+      const lag=beat*period,i=Math.floor(lag);
+      if(i+1>limit||lag>env.length*.65)break;
+      const weight=1/Math.sqrt(beat);
+      sum+=weight*(corr[i]+(lag-i)*(corr[i+1]-corr[i]));
+      weights+=weight;
+    }
+    if(Math.max(corr[Math.floor(period)]||0,corr[Math.ceil(period)]||0)<.06)continue;
+    const raw=weights?sum/weights:0;
+    const score=raw*Math.exp(-.5*(Math.log2(rate/120)/.9)**2);
+    if(score>best){best=score;bpm=rate;confidence=raw;}
+  }
+  return confidence<.06?none:{bpm,confidence};
+
 }
 
 // ---------- words for numbers ----------
