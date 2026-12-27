@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "pack": "70_Controlled_Muffled_Comparison",
+  "checked_by": "Lumen",
+  "note": "Verified reference samples exactly against their original stored source using the documented fixed gain and, when applicable, second-order 1200 Hz low-pass. These are synthetic contrasts, not distance measurements.",
+  "answers": {
+    "audio/ambulance_three_tone__ambulance_three_tone__1463_0.000s_quiet_reference.wav": {
+      "pair_id": "ambulance_three_tone__1463_0.000s",
+      "pair_role": "quiet_reference",
+      "original_label": "ambulance_three_tone",
+      "source_pack": "61_Ambulance_Sirens",
+      "source_file": "audio/ambulance_three_tone__1463_0.000s.wav",
+      "gain": 0.5,
+      "lowpass_hz": null,
+      "reference_basis": "verified exact digital transformation; no real physical distance inferred"
+    },
+    "audio/ambulance_three_tone__ambulance_three_tone__1463_0.000s_lowpass_muffled.wav": {
+      "pair_id": "ambulance_three_tone__1463_0.000s",
+      "pair_role": "lowpass_muffled",
+      "original_label": "ambulance_three_tone",
+      "source_pack": "61_Ambulance_Sirens",
+      "source_file": "audio/ambulance_three_tone__1463_0.000s.wav",
+      "gain": 0.25,
+      "lowpass_hz": 1200,
+      "reference_basis": "verified exact digital transformation; no real physical distance inferred"
+    },
+    "audio/building_fire_alarm__building_fire_alarm__319413_0.000s_quiet_reference.wav": {
+      "pair_id": "building_fire_alarm__319413_0.000s",
+      "pair_role": "quiet_reference",
+      "original_label": "building_fire_alarm",
+      "source_pack": "64_Emergency_Alarms",
+      "source_file": "audio/building_fire_alarm__319413_0.000s.wav",
+      "gain": 0.5,
+      "lowpass_hz": null,
+      "reference_basis": "verified exact digital transformation; no real physical distance inferred"
+    },
+    "audio/building_fire_alarm__building_fire_alarm__319413_0.000s_lowpass_muffled.wav": {
+      "pair_id": "building_fire_alarm__319413_0.000s",
+      "pair_role": "lowpass_muffled",
+      "original_label": "building_fire_alarm",
+      "source_pack": "64_Emergency_Alarms",
+      "source_file": "audio/building_fire_alarm__319413_0.000s.wav",
+      "gain": 0.25,
+      "lowpass_hz": 1200,
+      "reference_basis": "verified exact digital transformation; no real physical distance inferred"
+    },
+    "audio/what_are_you_doing__what_are_you_doing__331911_12.430s_quiet_reference.wav": {
+      "pair_id": "what_are_you_doing__331911_12.430s",
+      "pair_role": "quiet_reference",
+      "original_label": "what_are_you_doing",
+      "source_pack": "52_English_Voice_Prosody",
+      "source_file": "audio/what_are_you_doing__331911_12.430s.wav",
+      "gain": 0.5,
+      "lowpass_hz": null,
+      "reference_basis": "verified exact digital transformation; no real physical distance inferred"
+    },
+    "audio/what_are_you_doing__what_are_you_doing__331911_12.430s_lowpass_muffled.wav": {
+      "pair_id": "what_are_you_doing__331911_12.430s",
+      "pair_role": "lowpass_muffled",
+      "original_label": "what_are_you_doing",
+      "source_pack": "52_English_Voice_Prosody",
+      "source_file": "audio/what_are_you_doing__331911_12.430s.wav",
+      "gain": 0.25,
+      "lowpass_hz": 1200,
+      "reference_basis": "verified exact digital transformation; no real physical distance inferred"
+    },
+    "audio/glass_breaking__glass_breaking__0148_quiet_reference.wav": {
+      "pair_id": "glass_breaking__0148",
+      "pair_role": "quiet_reference",
+      "original_label": "glass_breaking",
+      "source_pack": "48_Breaking_Smashing",
+      "source_file": "audio/glass_breaking__0148.wav",
+      "gain": 0.5,
+      "lowpass_hz": null,
+      "reference_basis": "verified exact digital transformation; no real physical distance inferred"
+    },
+    "audio/glass_breaking__glass_breaking__0148_lowpass_muffled.wav": {
+      "pair_id": "glass_breaking__0148",
+      "pair_role": "lowpass_muffled",
+      "original_label": "glass_breaking",
+      "source_pack": "48_Breaking_Smashing",
+      "source_file": "audio/glass_breaking__0148.wav",
+      "gain": 0.25,
+      "lowpass_hz": 1200,
+      "reference_basis": "verified exact digital transformation; no real physical distance inferred"
+    }
+  }
+}

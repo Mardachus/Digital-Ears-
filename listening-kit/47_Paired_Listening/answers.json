@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "pack": "47_Paired_Listening",
+  "checked_by": "Lumen",
+  "note": "Every mixture is verified sample-for-sample as the sum of its two aligned reference files. Component intervals are inserted source durations, not a precise onset label; do not split paired or repeated sources across training and evaluation.",
+  "answers": {
+    "audio/neutral__speech_and_fan_reference_a.wav": {
+      "pair_id": "speech_and_fan",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "neutral",
+          "start_seconds": 0,
+          "end_seconds": 1.6386,
+          "reference_file": "audio/neutral__speech_and_fan_reference_a.wav",
+          "source_group": "Thorsten-Mueller-single-speaker",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/electric_fan__speech_and_fan_reference_b.wav": {
+      "pair_id": "speech_and_fan",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "electric_fan",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/electric_fan__speech_and_fan_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/electric-fan-1-s0078.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/speech_and_fan__speech_and_fan_mixture.wav": {
+      "pair_id": "speech_and_fan",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "neutral",
+          "start_seconds": 0,
+          "end_seconds": 1.6386,
+          "reference_file": "audio/neutral__speech_and_fan_reference_a.wav",
+          "source_group": "Thorsten-Mueller-single-speaker",
+          "gain": 0.45
+        },
+        {
+          "label": "electric_fan",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/electric_fan__speech_and_fan_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/electric-fan-1-s0078.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/knocking__knock_and_vacuum_reference_a.wav": {
+      "pair_id": "knock_and_vacuum",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "knocking",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/knocking__knock_and_vacuum_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/door-knock-s0095.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/vacuum_running__knock_and_vacuum_reference_b.wav": {
+      "pair_id": "knock_and_vacuum",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "vacuum_running",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/vacuum_running__knock_and_vacuum_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/vacuuming-s0722.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/knock_and_vacuum__knock_and_vacuum_mixture.wav": {
+      "pair_id": "knock_and_vacuum",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "knocking",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/knocking__knock_and_vacuum_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/door-knock-s0095.html",
+          "gain": 0.45
+        },
+        {
+          "label": "vacuum_running",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/vacuum_running__knock_and_vacuum_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/vacuuming-s0722.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/electric_kettle__kettle_and_door_reference_a.wav": {
+      "pair_id": "kettle_and_door",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "electric_kettle",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/electric_kettle__kettle_and_door_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/electric-kettle-s0660.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/door_close__kettle_and_door_reference_b.wav": {
+      "pair_id": "kettle_and_door",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "door_close",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/door_close__kettle_and_door_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/apartment-door-closing-1-s1704.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/kettle_and_door__kettle_and_door_mixture.wav": {
+      "pair_id": "kettle_and_door",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "electric_kettle",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/electric_kettle__kettle_and_door_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/electric-kettle-s0660.html",
+          "gain": 0.45
+        },
+        {
+          "label": "door_close",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/door_close__kettle_and_door_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/apartment-door-closing-1-s1704.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/laptop_typing__typing_and_phone_reference_a.wav": {
+      "pair_id": "typing_and_phone",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "laptop_typing",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/laptop_typing__typing_and_phone_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/slow-macbook-keyboard-1-s1726.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/phone_vibration__typing_and_phone_reference_b.wav": {
+      "pair_id": "typing_and_phone",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "phone_vibration",
+          "start_seconds": 0,
+          "end_seconds": 1.0721,
+          "reference_file": "audio/phone_vibration__typing_and_phone_reference_b.wav",
+          "source_group": "https://freesound.org/people/Breviceps/sounds/515295/",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/typing_and_phone__typing_and_phone_mixture.wav": {
+      "pair_id": "typing_and_phone",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "laptop_typing",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/laptop_typing__typing_and_phone_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/slow-macbook-keyboard-1-s1726.html",
+          "gain": 0.45
+        },
+        {
+          "label": "phone_vibration",
+          "start_seconds": 0,
+          "end_seconds": 1.0721,
+          "reference_file": "audio/phone_vibration__typing_and_phone_reference_b.wav",
+          "source_group": "https://freesound.org/people/Breviceps/sounds/515295/",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/stairs_wood_barefoot__stairs_and_dog_reference_a.wav": {
+      "pair_id": "stairs_and_dog",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "stairs_wood_barefoot",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/stairs_wood_barefoot__stairs_and_dog_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/footsteps-barefoot-on-wooden-stairs-s0181.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/dog_wet_fur_shake__stairs_and_dog_reference_b.wav": {
+      "pair_id": "stairs_and_dog",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "dog_wet_fur_shake",
+          "start_seconds": 0,
+          "end_seconds": 1.345,
+          "reference_file": "audio/dog_wet_fur_shake__stairs_and_dog_reference_b.wav",
+          "source_group": "https://freesound.org/people/giddster/sounds/435368/",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/stairs_and_dog__stairs_and_dog_mixture.wav": {
+      "pair_id": "stairs_and_dog",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "stairs_wood_barefoot",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/stairs_wood_barefoot__stairs_and_dog_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/footsteps-barefoot-on-wooden-stairs-s0181.html",
+          "gain": 0.45
+        },
+        {
+          "label": "dog_wet_fur_shake",
+          "start_seconds": 0,
+          "end_seconds": 1.345,
+          "reference_file": "audio/dog_wet_fur_shake__stairs_and_dog_reference_b.wav",
+          "source_group": "https://freesound.org/people/giddster/sounds/435368/",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    }
+  }
+}

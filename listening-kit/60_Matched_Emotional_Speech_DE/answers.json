@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "pack": "60_Matched_Emotional_Speech_DE",
+  "checked_by": "Lumen",
+  "note": "Source dataset recording prompts and repeated text, not inferred emotion. Same speaker is present in both packs; speaker-disjoint evaluation requires another actor.",
+  "answers": {
+    "audio/surprised__4e45f6770d146bc20452d8337a8b2954_0.000s.wav": {
+      "acting_prompt": "surprised",
+      "phrase_group": "phrase06",
+      "transcript": "Das könnte dir so passen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/surprised__89cdaffc8abd64800146baf3ed70b7cd_0.000s.wav": {
+      "acting_prompt": "surprised",
+      "phrase_group": "phrase07",
+      "transcript": "Du weißt ja, wie das ist.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/surprised__f2b06aa1103c26d530cc919c5b423224_0.000s.wav": {
+      "acting_prompt": "surprised",
+      "phrase_group": "phrase04",
+      "transcript": "Bisher kein einziges Mal.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/surprised__2e549180a9d7591a11d08112bf67f422_0.000s.wav": {
+      "acting_prompt": "surprised",
+      "phrase_group": "phrase05",
+      "transcript": "Da ist ja alles verklebt.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/amused__4e45f6770d146bc20452d8337a8b2954_0.000s.wav": {
+      "acting_prompt": "amused",
+      "phrase_group": "phrase06",
+      "transcript": "Das könnte dir so passen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/amused__89cdaffc8abd64800146baf3ed70b7cd_0.000s.wav": {
+      "acting_prompt": "amused",
+      "phrase_group": "phrase07",
+      "transcript": "Du weißt ja, wie das ist.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/amused__f2b06aa1103c26d530cc919c5b423224_0.000s.wav": {
+      "acting_prompt": "amused",
+      "phrase_group": "phrase04",
+      "transcript": "Bisher kein einziges Mal.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/amused__2e549180a9d7591a11d08112bf67f422_0.000s.wav": {
+      "acting_prompt": "amused",
+      "phrase_group": "phrase05",
+      "transcript": "Da ist ja alles verklebt.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/whisper__4e45f6770d146bc20452d8337a8b2954_0.000s.wav": {
+      "acting_prompt": "whisper",
+      "phrase_group": "phrase06",
+      "transcript": "Das könnte dir so passen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/whisper__89cdaffc8abd64800146baf3ed70b7cd_0.000s.wav": {
+      "acting_prompt": "whisper",
+      "phrase_group": "phrase07",
+      "transcript": "Du weißt ja, wie das ist.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/whisper__f2b06aa1103c26d530cc919c5b423224_0.000s.wav": {
+      "acting_prompt": "whisper",
+      "phrase_group": "phrase04",
+      "transcript": "Bisher kein einziges Mal.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/whisper__2e549180a9d7591a11d08112bf67f422_0.000s.wav": {
+      "acting_prompt": "whisper",
+      "phrase_group": "phrase05",
+      "transcript": "Da ist ja alles verklebt.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/disgusted__4e45f6770d146bc20452d8337a8b2954_0.000s.wav": {
+      "acting_prompt": "disgusted",
+      "phrase_group": "phrase06",
+      "transcript": "Das könnte dir so passen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/disgusted__89cdaffc8abd64800146baf3ed70b7cd_0.000s.wav": {
+      "acting_prompt": "disgusted",
+      "phrase_group": "phrase07",
+      "transcript": "Du weißt ja, wie das ist.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/disgusted__f2b06aa1103c26d530cc919c5b423224_0.000s.wav": {
+      "acting_prompt": "disgusted",
+      "phrase_group": "phrase04",
+      "transcript": "Bisher kein einziges Mal.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/disgusted__2e549180a9d7591a11d08112bf67f422_0.000s.wav": {
+      "acting_prompt": "disgusted",
+      "phrase_group": "phrase05",
+      "transcript": "Da ist ja alles verklebt.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/sleepy__4e45f6770d146bc20452d8337a8b2954_0.000s.wav": {
+      "acting_prompt": "sleepy",
+      "phrase_group": "phrase06",
+      "transcript": "Das könnte dir so passen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/sleepy__89cdaffc8abd64800146baf3ed70b7cd_0.000s.wav": {
+      "acting_prompt": "sleepy",
+      "phrase_group": "phrase07",
+      "transcript": "Du weißt ja, wie das ist.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/sleepy__f2b06aa1103c26d530cc919c5b423224_0.000s.wav": {
+      "acting_prompt": "sleepy",
+      "phrase_group": "phrase04",
+      "transcript": "Bisher kein einziges Mal.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/sleepy__2e549180a9d7591a11d08112bf67f422_0.000s.wav": {
+      "acting_prompt": "sleepy",
+      "phrase_group": "phrase05",
+      "transcript": "Da ist ja alles verklebt.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/drunk__4e45f6770d146bc20452d8337a8b2954_0.000s.wav": {
+      "acting_prompt": "drunk",
+      "phrase_group": "phrase06",
+      "transcript": "Das könnte dir so passen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/drunk__89cdaffc8abd64800146baf3ed70b7cd_0.000s.wav": {
+      "acting_prompt": "drunk",
+      "phrase_group": "phrase07",
+      "transcript": "Du weißt ja, wie das ist.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/drunk__f2b06aa1103c26d530cc919c5b423224_0.000s.wav": {
+      "acting_prompt": "drunk",
+      "phrase_group": "phrase04",
+      "transcript": "Bisher kein einziges Mal.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/drunk__2e549180a9d7591a11d08112bf67f422_0.000s.wav": {
+      "acting_prompt": "drunk",
+      "phrase_group": "phrase05",
+      "transcript": "Da ist ja alles verklebt.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/angry__4e45f6770d146bc20452d8337a8b2954_0.000s.wav": {
+      "acting_prompt": "angry",
+      "phrase_group": "phrase06",
+      "transcript": "Das könnte dir so passen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/angry__89cdaffc8abd64800146baf3ed70b7cd_0.000s.wav": {
+      "acting_prompt": "angry",
+      "phrase_group": "phrase07",
+      "transcript": "Du weißt ja, wie das ist.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/angry__f2b06aa1103c26d530cc919c5b423224_0.000s.wav": {
+      "acting_prompt": "angry",
+      "phrase_group": "phrase04",
+      "transcript": "Bisher kein einziges Mal.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/angry__2e549180a9d7591a11d08112bf67f422_0.000s.wav": {
+      "acting_prompt": "angry",
+      "phrase_group": "phrase05",
+      "transcript": "Da ist ja alles verklebt.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/neutral__4e45f6770d146bc20452d8337a8b2954_0.000s.wav": {
+      "acting_prompt": "neutral",
+      "phrase_group": "phrase06",
+      "transcript": "Das könnte dir so passen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/neutral__89cdaffc8abd64800146baf3ed70b7cd_0.000s.wav": {
+      "acting_prompt": "neutral",
+      "phrase_group": "phrase07",
+      "transcript": "Du weißt ja, wie das ist.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/neutral__f2b06aa1103c26d530cc919c5b423224_0.000s.wav": {
+      "acting_prompt": "neutral",
+      "phrase_group": "phrase04",
+      "transcript": "Bisher kein einziges Mal.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/neutral__2e549180a9d7591a11d08112bf67f422_0.000s.wav": {
+      "acting_prompt": "neutral",
+      "phrase_group": "phrase05",
+      "transcript": "Da ist ja alles verklebt.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    }
+  }
+}

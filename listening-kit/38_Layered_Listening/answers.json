@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "pack": "38_Layered_Listening",
+  "checked_by": "Lumen",
+  "note": "Verified each stored mixture against the integer sum of its aligned stems. Component timestamps refer to inserted clip ranges, not precise acoustic onsets. Keep source groups together in training/evaluation.",
+  "answers": {
+    "audio/kitchen_easy__controlled_mix.wav": {
+      "components": [
+        {
+          "label": "fridge_hum",
+          "start_seconds": 0,
+          "end_seconds": 6.0,
+          "reference_file": "stems/kitchen_easy/01_fridge_hum.wav",
+          "source_group": "https://bigsoundbank.com/fridge-s1157.html",
+          "gain_db": -12
+        },
+        {
+          "label": "plate_set_down",
+          "start_seconds": 1,
+          "end_seconds": 4.0,
+          "reference_file": "stems/kitchen_easy/02_plate_set_down.wav",
+          "source_group": "https://bigsoundbank.com/large-plate-set-on-table-s1189.html",
+          "gain_db": -4
+        },
+        {
+          "label": "microwave_bell",
+          "start_seconds": 3.0,
+          "end_seconds": 5.281,
+          "reference_file": "stems/kitchen_easy/03_microwave_bell.wav",
+          "source_group": "https://bigsoundbank.com/microwave-bell-s1631.html",
+          "gain_db": -3
+        }
+      ],
+      "duration_seconds": 8.0,
+      "checked_mix_max_abs_error_pcm": 0,
+      "reference_basis": "stored aligned stems; assembly timing, not independently annotated onset"
+    },
+    "audio/kitchen_busy__controlled_mix.wav": {
+      "components": [
+        {
+          "label": "electric_kettle",
+          "start_seconds": 0,
+          "end_seconds": 6.0,
+          "reference_file": "stems/kitchen_busy/01_electric_kettle.wav",
+          "source_group": "https://bigsoundbank.com/electric-kettle-s0660.html",
+          "gain_db": -8
+        },
+        {
+          "label": "faucet",
+          "start_seconds": 1.5,
+          "end_seconds": 4.5,
+          "reference_file": "stems/kitchen_busy/02_faucet.wav",
+          "source_group": "https://bigsoundbank.com/faucet-3-s0652.html",
+          "gain_db": -7
+        },
+        {
+          "label": "cutlery_on_plate",
+          "start_seconds": 2.0,
+          "end_seconds": 5.0,
+          "reference_file": "stems/kitchen_busy/03_cutlery_on_plate.wav",
+          "source_group": "https://bigsoundbank.com/cutlery-manipulations-on-plate-s1193.html",
+          "gain_db": -4
+        },
+        {
+          "label": "microwave_button_beeps",
+          "start_seconds": 3.0,
+          "end_seconds": 8.0,
+          "reference_file": "stems/kitchen_busy/04_microwave_button_beeps.wav",
+          "source_group": "https://freesound.org/people/simosco/sounds/235558/",
+          "gain_db": -7
+        }
+      ],
+      "duration_seconds": 8.0,
+      "checked_mix_max_abs_error_pcm": 0,
+      "reference_basis": "stored aligned stems; assembly timing, not independently annotated onset"
+    },
+    "audio/desk_with_dog__controlled_mix.wav": {
+      "components": [
+        {
+          "label": "laptop_typing",
+          "start_seconds": 0,
+          "end_seconds": 6.0,
+          "reference_file": "stems/desk_with_dog/01_laptop_typing.wav",
+          "source_group": "https://bigsoundbank.com/slow-macbook-keyboard-1-s1726.html",
+          "gain_db": -6
+        },
+        {
+          "label": "dog_whining",
+          "start_seconds": 1,
+          "end_seconds": 7.0,
+          "reference_file": "stems/desk_with_dog/02_dog_whining.wav",
+          "source_group": "https://freesound.org/people/Breviceps/sounds/462660/",
+          "gain_db": -10
+        },
+        {
+          "label": "phone_vibration",
+          "start_seconds": 3,
+          "end_seconds": 4.0721,
+          "reference_file": "stems/desk_with_dog/03_phone_vibration.wav",
+          "source_group": "https://freesound.org/people/Breviceps/sounds/515295/",
+          "gain_db": -2
+        },
+        {
+          "label": "dog_collar_shake",
+          "start_seconds": 4,
+          "end_seconds": 7.169,
+          "reference_file": "stems/desk_with_dog/04_dog_collar_shake.wav",
+          "source_group": "https://freesound.org/people/jedg/sounds/505822/",
+          "gain_db": -4
+        }
+      ],
+      "duration_seconds": 8.0,
+      "checked_mix_max_abs_error_pcm": 0,
+      "reference_basis": "stored aligned stems; assembly timing, not independently annotated onset"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "pack": "19_Woodwinds",
+  "checked_by": "Lumen",
+  "note": "Nominal sounding pitches checked against the WAV spectrum independent of Ears. Source octave numbering varies by instrument/patch; pitches are targets, not measured instantaneous F0. Vibrato, detuning, and harmonics can shift measured pitch. Ambiguous Clavisynth samples and unpitched material deliberately omitted.",
+  "answers": {
+    "audio/flute_staccato__LDFlute_stac_A3_v1_rr1.wav": {
+      "note_hz": 440.0,
+      "note": "A4",
+      "source_note": "A3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        441.8,
+        432.7,
+        425.7,
+        1315.7,
+        1320.9
+      ],
+      "autocorrelation_candidate_hz": 444.4
+    },
+    "audio/flute_vibrato__LDFlute_expvib_C4_v1_1.wav": {
+      "note_hz": 523.25,
+      "note": "C5",
+      "source_note": "C4",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        522.8,
+        1568.7,
+        1574.0,
+        528.2,
+        1045.8
+      ],
+      "autocorrelation_candidate_hz": 516.1
+    },
+    "audio/clarinet_staccato__DCClar_stac_Asharp2_v1_rr1_sum.wav": {
+      "note_hz": 233.08,
+      "note": "A#3",
+      "source_note": "A#2",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        231.4,
+        223.6,
+        238.0,
+        687.3,
+        697.0
+      ],
+      "autocorrelation_candidate_hz": 228.6
+    },
+    "audio/clarinet_staccato__DCClar_stac_Asharp3_v1_rr1_sum.wav": {
+      "note_hz": 466.16,
+      "note": "A#4",
+      "source_note": "A#3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        469.1,
+        463.7,
+        456.3,
+        481.0,
+        445.9
+      ],
+      "autocorrelation_candidate_hz": 457.1
+    },
+    "audio/oboe_staccato__Oboe_Stacc_Asharp2_v1_rr1_Main.wav": {
+      "note_hz": 233.08,
+      "note": "A#3",
+      "source_note": "A#2",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        1164.1,
+        466.7,
+        1399.5,
+        934.7,
+        697.0
+      ],
+      "autocorrelation_candidate_hz": 231.9
+    },
+    "audio/oboe_staccato__Oboe_Stacc_Asharp3_v1_rr1_Main.wav": {
+      "note_hz": 466.16,
+      "note": "A#4",
+      "source_note": "A#3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        1394.8,
+        464.6,
+        1387.5,
+        23.6,
+        1408.8
+      ],
+      "autocorrelation_candidate_hz": 1454.5
+    },
+    "audio/bassoon_staccato__PSBassoon_C2_v1_rr1.wav": {
+      "note_hz": 130.81,
+      "note": "C3",
+      "source_note": "C2",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        392.6,
+        523.8,
+        263.3,
+        656.0,
+        653.3
+      ],
+      "autocorrelation_candidate_hz": 131.1
+    },
+    "audio/bassoon_staccato__PSBassoon_C3_v1_rr1.wav": {
+      "note_hz": 261.63,
+      "note": "C4",
+      "source_note": "C3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        522.8,
+        262.5,
+        783.8,
+        1307.4,
+        530.3
+      ],
+      "autocorrelation_candidate_hz": 516.1
+    },
+    "audio/piccolo_sustain__piccolo_C5_sustain1.wav": {
+      "note_hz": 1046.5,
+      "note": "C6",
+      "source_note": "C5",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        1044.6,
+        1050.4,
+        1038.7,
+        1055.9,
+        1032.8
+      ],
+      "autocorrelation_candidate_hz": 1066.7
+    },
+    "audio/piccolo_sustain__piccolo_G4_sustain1.wav": {
+      "note_hz": 783.99,
+      "note": "G5",
+      "source_note": "G4",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        785.2,
+        790.5,
+        780.5,
+        773.9,
+        767.8
+      ],
+      "autocorrelation_candidate_hz": 800.0
+    }
+  }
+}

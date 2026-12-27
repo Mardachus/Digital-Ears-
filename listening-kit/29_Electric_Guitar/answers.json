@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "pack": "29_Electric_Guitar",
+  "checked_by": "Lumen",
+  "note": "Nominal sounding pitches checked against the WAV spectrum independent of Ears. Source octave numbering varies by instrument/patch; pitches are targets, not measured instantaneous F0. Vibrato, detuning, and harmonics can shift measured pitch. Ambiguous Clavisynth samples and unpitched material deliberately omitted.",
+  "answers": {
+    "audio/electric_guitar_clean__A2_s2_01.wav": {
+      "note_hz": 110.0,
+      "note": "A2",
+      "source_note": "A2",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        110.1,
+        330.4,
+        220.5,
+        441.7,
+        2359.0
+      ],
+      "autocorrelation_candidate_hz": 111.9
+    },
+    "audio/electric_guitar_clean__A2_s2_soft_01.wav": {
+      "note_hz": 110.0,
+      "note": "A2",
+      "source_note": "A2",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        108.8,
+        218.0,
+        326.9,
+        435.9,
+        105.1
+      ],
+      "autocorrelation_candidate_hz": 108.8
+    },
+    "audio/electric_guitar_clean__B3_s5_01.wav": {
+      "note_hz": 246.94,
+      "note": "B3",
+      "source_note": "B3",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        1976.8,
+        1729.1,
+        247.1,
+        2225.0,
+        740.7
+      ],
+      "autocorrelation_candidate_hz": 2000.0
+    },
+    "audio/electric_guitar_clean__B3_s5_soft_01.wav": {
+      "note_hz": 246.94,
+      "note": "B3",
+      "source_note": "B3",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        247.6,
+        495.1,
+        742.7,
+        2230.6,
+        491.8
+      ],
+      "autocorrelation_candidate_hz": 246.2
+    },
+    "audio/electric_guitar_clean__E2_s1_01.wav": {
+      "note_hz": 82.41,
+      "note": "E2",
+      "source_note": "E2",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        164.7,
+        82.4,
+        247.6,
+        413.1,
+        330.3
+      ],
+      "autocorrelation_candidate_hz": 82.5
+    },
+    "audio/electric_guitar_clean__E4_s6_01.wav": {
+      "note_hz": 329.63,
+      "note": "E4",
+      "source_note": "E4",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        329.5,
+        1976.8,
+        1647.1,
+        988.3,
+        658.9
+      ],
+      "autocorrelation_candidate_hz": 326.5
+    },
+    "audio/electric_guitar_clean__Asharp5_s6_01.wav": {
+      "note_hz": 932.33,
+      "note": "A#5",
+      "source_note": "A#5",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        2803.6,
+        1868.4,
+        933.7,
+        1876.7,
+        1865.0
+      ],
+      "autocorrelation_candidate_hz": 941.2
+    }
+  }
+}

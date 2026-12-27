@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "pack": "18_Strings",
+  "checked_by": "Lumen",
+  "note": "Nominal sounding pitches checked against the WAV spectrum independent of Ears. Source octave numbering varies by instrument/patch; pitches are targets, not measured instantaneous F0. Vibrato, detuning, and harmonics can shift measured pitch. Ambiguous Clavisynth samples and unpitched material deliberately omitted.",
+  "answers": {
+    "audio/violin_bowed__LLVln_ArcoVib_A3_f.wav": {
+      "note_hz": 220.0,
+      "note": "A3",
+      "source_note": "A3",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        439.3,
+        873.8,
+        878.7,
+        2186.9,
+        658.9
+      ],
+      "autocorrelation_candidate_hz": 219.2
+    },
+    "audio/violin_bowed__LLVln_ArcoVib_C4_p.wav": {
+      "note_hz": 261.63,
+      "note": "C4",
+      "source_note": "C4",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        529.9,
+        264.8,
+        525.6,
+        534.5,
+        260.5
+      ],
+      "autocorrelation_candidate_hz": 266.7
+    },
+    "audio/violin_plucked__LLVln_Pizz_A3_f_RR1.wav": {
+      "note_hz": 220.0,
+      "note": "A3",
+      "source_note": "A3",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        219.0,
+        658.4,
+        438.2,
+        882.6,
+        876.8
+      ],
+      "autocorrelation_candidate_hz": 222.2
+    },
+    "audio/cello_section_bowed__susvib_C3_v1_1.wav": {
+      "note_hz": 261.63,
+      "note": "C4",
+      "source_note": "C3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        261.5,
+        785.4,
+        1046.8,
+        257.1,
+        790.0
+      ],
+      "autocorrelation_candidate_hz": 262.3
+    },
+    "audio/cello_section_plucked__pizzT_C3_v1_RR1.wav": {
+      "note_hz": 261.63,
+      "note": "C4",
+      "source_note": "C3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        262.6,
+        259.2,
+        266.7,
+        284.4,
+        139.4
+      ],
+      "autocorrelation_candidate_hz": 262.3
+    },
+    "audio/viola_section_bowed__ViolaEns_susvib_A3_v1_1.wav": {
+      "note_hz": 440.0,
+      "note": "A4",
+      "source_note": "A3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        440.6,
+        1762.1,
+        880.7,
+        1321.2,
+        3082.2
+      ],
+      "autocorrelation_candidate_hz": 444.4
+    },
+    "audio/viola_section_plucked__ViolaEns_pizz_A3_v1_rr1.wav": {
+      "note_hz": 440.0,
+      "note": "A4",
+      "source_note": "A3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        440.2,
+        447.8,
+        412.2,
+        459.5,
+        418.9
+      ],
+      "autocorrelation_candidate_hz": 444.4
+    },
+    "audio/contrabass_plucked__BKCtbss_Pizz_A1_v1_rr1.wav": {
+      "note_hz": 110.0,
+      "note": "A2",
+      "source_note": "A1",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        112.8,
+        104.0,
+        100.3,
+        332.6,
+        67.6
+      ],
+      "autocorrelation_candidate_hz": 108.1
+    },
+    "audio/contrabass_plucked__BKCtbss_Pizz_C1_v1_rr1.wav": {
+      "note_hz": 65.41,
+      "note": "C2",
+      "source_note": "C1",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        64.9,
+        69.0,
+        132.3,
+        196.4,
+        75.2
+      ],
+      "autocorrelation_candidate_hz": 65.3
+    },
+    "audio/harp__KSHarp_C3_mf.wav": {
+      "note_hz": 130.81,
+      "note": "C3",
+      "source_note": "C3",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        391.8,
+        130.6,
+        654.3,
+        261.4,
+        395.4
+      ],
+      "autocorrelation_candidate_hz": 390.2
+    },
+    "audio/harp__KSHarp_C5_mf.wav": {
+      "note_hz": 523.25,
+      "note": "C5",
+      "source_note": "C5",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        519.8,
+        523.1,
+        1562.7,
+        1040.3,
+        1558.1
+      ],
+      "autocorrelation_candidate_hz": 516.1
+    }
+  }
+}
