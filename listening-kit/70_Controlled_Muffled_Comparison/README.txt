@@ -1,0 +1,1 @@
+Digital Ears / four controlled direct vs muffled contrasts. Both versions intentionally derived from the same CC0 source; no claim of real distance. Treat these as paired references, not new independent recordings. No autoplay.
