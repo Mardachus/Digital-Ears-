@@ -196,7 +196,11 @@ export function tempo(frames,sr,hop){
     const score=raw*Math.exp(-.5*(Math.log2(rate/120)/.9)**2);
     if(score>best){best=score;bpm=rate;confidence=raw;}
   }
-  return confidence<.06?none:{bpm,confidence};
+  if(confidence<.06)return none;
+  // Aurelian: half-time trap. If double speed lines up just as well, a listener taps the faster one.
+  const comb=r=>{const p=60*fps/r;let s2=0,w2=0;for(let beat=1;beat<=8;beat++){const lag=beat*p,i=Math.floor(lag);if(i+1>limit||lag>env.length*.65)break;const w=1/Math.sqrt(beat);s2+=w*(corr[i]+(lag-i)*(corr[i+1]-corr[i]));w2+=w;}return w2?s2/w2:0;};
+  if(bpm*2<=210&&comb(bpm*2)>=0.95*confidence)return {bpm:bpm*2,confidence:comb(bpm*2)};
+  return {bpm,confidence};
 
 }
 
