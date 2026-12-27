@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "pack": "31_Techno_EDM",
+  "checked_by": "Lumen",
+  "note": "Source-declared BPM checked against manifest/recorded sample duration. Not a manual tap-along or an independent beat annotation. Do not repeat cropped excerpts as if seamless: their boundary can introduce artificial periodicity. No guessed tempo or key.",
+  "answers": {
+    "audio/edm_drums_140_bpm__554146.wav": {
+      "bpm": 140,
+      "bpm_basis": "creator/source-declared tempo, not a hand-tapped measurement",
+      "duration_seconds": 3.44925,
+      "expected_beats_in_clip": 8.0483,
+      "source_url": "https://freesound.org/people/Fupicat/sounds/554146/",
+      "loop_boundary_status": "duration consistent with full four-beat bars (not a seam test)"
+    },
+    "audio/hard_edm_drums_140_bpm__554147.wav": {
+      "bpm": 140,
+      "bpm_basis": "creator/source-declared tempo, not a hand-tapped measurement",
+      "duration_seconds": 6.0,
+      "expected_beats_in_clip": 14.0,
+      "source_url": "https://freesound.org/people/Fupicat/sounds/554147/",
+      "loop_boundary_status": "excerpt, not assumed seamless"
+    }
+  }
+}

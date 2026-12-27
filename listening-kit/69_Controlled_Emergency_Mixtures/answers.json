@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "pack": "69_Controlled_Emergency_Mixtures",
+  "checked_by": "Lumen",
+  "note": "Every mixture is verified sample-for-sample as the sum of its two aligned reference files. Component intervals are inserted source durations, not a precise onset label; do not split paired or repeated sources across training and evaluation.",
+  "answers": {
+    "audio/ambulance_three_tone__ambulance_in_rain_reference_a.wav": {
+      "pair_id": "ambulance_in_rain",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "ambulance_three_tone",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/ambulance_three_tone__ambulance_in_rain_reference_a.wav",
+          "source_group": "BSB:french_ambulance_recording_family",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/rain_terrace__ambulance_in_rain_reference_b.wav": {
+      "pair_id": "ambulance_in_rain",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "rain_terrace",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/rain_terrace__ambulance_in_rain_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/summer-rain-on-terrace-s1019.html",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/ambulance_in_rain__ambulance_in_rain_mixture.wav": {
+      "pair_id": "ambulance_in_rain",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "ambulance_three_tone",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/ambulance_three_tone__ambulance_in_rain_reference_a.wav",
+          "source_group": "BSB:french_ambulance_recording_family",
+          "gain": 0.4
+        },
+        {
+          "label": "rain_terrace",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/rain_terrace__ambulance_in_rain_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/summer-rain-on-terrace-s1019.html",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/building_fire_alarm__fire_alarm_and_worry_reference_a.wav": {
+      "pair_id": "fire_alarm_and_worry",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "building_fire_alarm",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/building_fire_alarm__fire_alarm_and_worry_reference_a.wav",
+          "source_group": "https://freesound.org/people/pushkin/sounds/319413/",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/performed_fear_oh_crap__fire_alarm_and_worry_reference_b.wav": {
+      "pair_id": "fire_alarm_and_worry",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "performed_fear_oh_crap",
+          "start_seconds": 0,
+          "end_seconds": 0.673,
+          "reference_file": "audio/performed_fear_oh_crap__fire_alarm_and_worry_reference_b.wav",
+          "source_group": "speaker:Sadiquecat",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/fire_alarm_and_worry__fire_alarm_and_worry_mixture.wav": {
+      "pair_id": "fire_alarm_and_worry",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "building_fire_alarm",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/building_fire_alarm__fire_alarm_and_worry_reference_a.wav",
+          "source_group": "https://freesound.org/people/pushkin/sounds/319413/",
+          "gain": 0.4
+        },
+        {
+          "label": "performed_fear_oh_crap",
+          "start_seconds": 0,
+          "end_seconds": 0.673,
+          "reference_file": "audio/performed_fear_oh_crap__fire_alarm_and_worry_reference_b.wav",
+          "source_group": "speaker:Sadiquecat",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/fire_truck_siren__fire_engine_and_wind_reference_a.wav": {
+      "pair_id": "fire_engine_and_wind",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "fire_truck_siren",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/fire_truck_siren__fire_engine_and_wind_reference_a.wav",
+          "source_group": "https://freesound.org/people/Latranz/sounds/520194/",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/wind__fire_engine_and_wind_reference_b.wav": {
+      "pair_id": "fire_engine_and_wind",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "wind",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/wind__fire_engine_and_wind_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/wind-in-tall-grass-s0908.html",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/fire_engine_and_wind__fire_engine_and_wind_mixture.wav": {
+      "pair_id": "fire_engine_and_wind",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "fire_truck_siren",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/fire_truck_siren__fire_engine_and_wind_reference_a.wav",
+          "source_group": "https://freesound.org/people/Latranz/sounds/520194/",
+          "gain": 0.4
+        },
+        {
+          "label": "wind",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/wind__fire_engine_and_wind_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/wind-in-tall-grass-s0908.html",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/synthetic_monitor_beep_sequence__monitor_and_voice_reference_a.wav": {
+      "pair_id": "monitor_and_voice",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "synthetic_monitor_beep_sequence",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/synthetic_monitor_beep_sequence__monitor_and_voice_reference_a.wav",
+          "source_group": "https://freesound.org/people/thegreatperson/sounds/210793/",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/performed_fear_do_not_panic__monitor_and_voice_reference_b.wav": {
+      "pair_id": "monitor_and_voice",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "performed_fear_do_not_panic",
+          "start_seconds": 0,
+          "end_seconds": 1.033,
+          "reference_file": "audio/performed_fear_do_not_panic__monitor_and_voice_reference_b.wav",
+          "source_group": "speaker:Sadiquecat",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/monitor_and_voice__monitor_and_voice_mixture.wav": {
+      "pair_id": "monitor_and_voice",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "synthetic_monitor_beep_sequence",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/synthetic_monitor_beep_sequence__monitor_and_voice_reference_a.wav",
+          "source_group": "https://freesound.org/people/thegreatperson/sounds/210793/",
+          "gain": 0.4
+        },
+        {
+          "label": "performed_fear_do_not_panic",
+          "start_seconds": 0,
+          "end_seconds": 1.033,
+          "reference_file": "audio/performed_fear_do_not_panic__monitor_and_voice_reference_b.wav",
+          "source_group": "speaker:Sadiquecat",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/police_siren_us__police_siren_and_glass_reference_a.wav": {
+      "pair_id": "police_siren_and_glass",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "police_siren_us",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/police_siren_us__police_siren_and_glass_reference_a.wav",
+          "source_group": "https://freesound.org/people/imagery2/sounds/458566/",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/glass_breaking__police_siren_and_glass_reference_b.wav": {
+      "pair_id": "police_siren_and_glass",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "glass_breaking",
+          "start_seconds": 0,
+          "end_seconds": 1.8808125,
+          "reference_file": "audio/glass_breaking__police_siren_and_glass_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/glass-burst-s0148.html",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/police_siren_and_glass__police_siren_and_glass_mixture.wav": {
+      "pair_id": "police_siren_and_glass",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "police_siren_us",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/police_siren_us__police_siren_and_glass_reference_a.wav",
+          "source_group": "https://freesound.org/people/imagery2/sounds/458566/",
+          "gain": 0.4
+        },
+        {
+          "label": "glass_breaking",
+          "start_seconds": 0,
+          "end_seconds": 1.8808125,
+          "reference_file": "audio/glass_breaking__police_siren_and_glass_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/glass-burst-s0148.html",
+          "gain": 0.4
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    }
+  }
+}

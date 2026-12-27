@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "pack": "57_Weather_Vocal_Music_Mixtures",
+  "checked_by": "Lumen",
+  "note": "Every mixture is verified sample-for-sample as the sum of its two aligned reference files. Component intervals are inserted source durations, not a precise onset label; do not split paired or repeated sources across training and evaluation.",
+  "answers": {
+    "audio/glass_breaking__glass_and_rain_reference_a.wav": {
+      "pair_id": "glass_and_rain",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "glass_breaking",
+          "start_seconds": 0,
+          "end_seconds": 1.8808,
+          "reference_file": "audio/glass_breaking__glass_and_rain_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/glass-burst-s0148.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/rain_terrace__glass_and_rain_reference_b.wav": {
+      "pair_id": "glass_and_rain",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "rain_terrace",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/rain_terrace__glass_and_rain_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/summer-rain-on-terrace-s1019.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/glass_and_rain__glass_and_rain_mixture.wav": {
+      "pair_id": "glass_and_rain",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "glass_breaking",
+          "start_seconds": 0,
+          "end_seconds": 1.8808,
+          "reference_file": "audio/glass_breaking__glass_and_rain_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/glass-burst-s0148.html",
+          "gain": 0.45
+        },
+        {
+          "label": "rain_terrace",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/rain_terrace__glass_and_rain_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/summer-rain-on-terrace-s1019.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/metal_drop__drop_and_wind_reference_a.wav": {
+      "pair_id": "drop_and_wind",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "metal_drop",
+          "start_seconds": 0,
+          "end_seconds": 1.057,
+          "reference_file": "audio/metal_drop__drop_and_wind_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/falling-sheet-steel-bar-1-s1771.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/wind__drop_and_wind_reference_b.wav": {
+      "pair_id": "drop_and_wind",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "wind",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/wind__drop_and_wind_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/wind-in-tall-grass-s0908.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/drop_and_wind__drop_and_wind_mixture.wav": {
+      "pair_id": "drop_and_wind",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "metal_drop",
+          "start_seconds": 0,
+          "end_seconds": 1.057,
+          "reference_file": "audio/metal_drop__drop_and_wind_reference_a.wav",
+          "source_group": "https://bigsoundbank.com/falling-sheet-steel-bar-1-s1771.html",
+          "gain": 0.45
+        },
+        {
+          "label": "wind",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/wind__drop_and_wind_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/wind-in-tall-grass-s0908.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/what_are_you_doing__speech_and_weather_reference_a.wav": {
+      "pair_id": "speech_and_weather",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "what_are_you_doing",
+          "start_seconds": 0,
+          "end_seconds": 1.0,
+          "reference_file": "audio/what_are_you_doing__speech_and_weather_reference_a.wav",
+          "source_group": "speaker:pyro13djt",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/rain_umbrella__speech_and_weather_reference_b.wav": {
+      "pair_id": "speech_and_weather",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "rain_umbrella",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/rain_umbrella__speech_and_weather_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/rain-under-an-umbrella-s2679.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/speech_and_weather__speech_and_weather_mixture.wav": {
+      "pair_id": "speech_and_weather",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "what_are_you_doing",
+          "start_seconds": 0,
+          "end_seconds": 1.0,
+          "reference_file": "audio/what_are_you_doing__speech_and_weather_reference_a.wav",
+          "source_group": "speaker:pyro13djt",
+          "gain": 0.45
+        },
+        {
+          "label": "rain_umbrella",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/rain_umbrella__speech_and_weather_reference_b.wav",
+          "source_group": "https://bigsoundbank.com/rain-under-an-umbrella-s2679.html",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/what_are_you_doing__speech_and_music_reference_a.wav": {
+      "pair_id": "speech_and_music",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "what_are_you_doing",
+          "start_seconds": 0,
+          "end_seconds": 1.5,
+          "reference_file": "audio/what_are_you_doing__speech_and_music_reference_a.wav",
+          "source_group": "speaker:pyro13djt",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/rhythm_guitar__speech_and_music_reference_b.wav": {
+      "pair_id": "speech_and_music",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "rhythm_guitar",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/rhythm_guitar__speech_and_music_reference_b.wav",
+          "source_group": "music_creator:deadrobotmusic",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/speech_and_music__speech_and_music_mixture.wav": {
+      "pair_id": "speech_and_music",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "what_are_you_doing",
+          "start_seconds": 0,
+          "end_seconds": 1.5,
+          "reference_file": "audio/what_are_you_doing__speech_and_music_reference_a.wav",
+          "source_group": "speaker:pyro13djt",
+          "gain": 0.45
+        },
+        {
+          "label": "rhythm_guitar",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/rhythm_guitar__speech_and_music_reference_b.wav",
+          "source_group": "music_creator:deadrobotmusic",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/performed_cough__cough_and_music_reference_a.wav": {
+      "pair_id": "cough_and_music",
+      "pair_role": "reference_a",
+      "components": [
+        {
+          "label": "performed_cough",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/performed_cough__cough_and_music_reference_a.wav",
+          "source_group": "speaker:kokopetiyot",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/slow_synth_beat__cough_and_music_reference_b.wav": {
+      "pair_id": "cough_and_music",
+      "pair_role": "reference_b",
+      "components": [
+        {
+          "label": "slow_synth_beat",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/slow_synth_beat__cough_and_music_reference_b.wav",
+          "source_group": "music_creator:ADnova",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    },
+    "audio/cough_and_music__cough_and_music_mixture.wav": {
+      "pair_id": "cough_and_music",
+      "pair_role": "mixture",
+      "components": [
+        {
+          "label": "performed_cough",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/performed_cough__cough_and_music_reference_a.wav",
+          "source_group": "speaker:kokopetiyot",
+          "gain": 0.45
+        },
+        {
+          "label": "slow_synth_beat",
+          "start_seconds": 0,
+          "end_seconds": 3.0,
+          "reference_file": "audio/slow_synth_beat__cough_and_music_reference_b.wav",
+          "source_group": "music_creator:ADnova",
+          "gain": 0.45
+        }
+      ],
+      "duration_seconds": 3,
+      "reference_basis": "verified integer additive triplet",
+      "checked_mix_max_abs_error_pcm": 0
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "pack": "39_Matched_Speech_Prosody_DE",
+  "checked_by": "Lumen",
+  "note": "Source dataset recording prompts and repeated text, not inferred emotion. Same speaker is present in both packs; speaker-disjoint evaluation requires another actor.",
+  "answers": {
+    "audio/amused__phrase01.wav": {
+      "acting_prompt": "amused",
+      "phrase_group": "phrase01",
+      "transcript": "Da kennt sich jemand aus.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/angry__phrase01.wav": {
+      "acting_prompt": "angry",
+      "phrase_group": "phrase01",
+      "transcript": "Da kennt sich jemand aus.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/disgusted__phrase01.wav": {
+      "acting_prompt": "disgusted",
+      "phrase_group": "phrase01",
+      "transcript": "Da kennt sich jemand aus.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/neutral__phrase01.wav": {
+      "acting_prompt": "neutral",
+      "phrase_group": "phrase01",
+      "transcript": "Da kennt sich jemand aus.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/sleepy__phrase01.wav": {
+      "acting_prompt": "sleepy",
+      "phrase_group": "phrase01",
+      "transcript": "Da kennt sich jemand aus.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/surprised__phrase01.wav": {
+      "acting_prompt": "surprised",
+      "phrase_group": "phrase01",
+      "transcript": "Da kennt sich jemand aus.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/whisper__phrase01.wav": {
+      "acting_prompt": "whisper",
+      "phrase_group": "phrase01",
+      "transcript": "Da kennt sich jemand aus.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/amused__phrase02.wav": {
+      "acting_prompt": "amused",
+      "phrase_group": "phrase02",
+      "transcript": "Das ist genau mein Humor.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/angry__phrase02.wav": {
+      "acting_prompt": "angry",
+      "phrase_group": "phrase02",
+      "transcript": "Das ist genau mein Humor.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/disgusted__phrase02.wav": {
+      "acting_prompt": "disgusted",
+      "phrase_group": "phrase02",
+      "transcript": "Das ist genau mein Humor.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/neutral__phrase02.wav": {
+      "acting_prompt": "neutral",
+      "phrase_group": "phrase02",
+      "transcript": "Das ist genau mein Humor.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/sleepy__phrase02.wav": {
+      "acting_prompt": "sleepy",
+      "phrase_group": "phrase02",
+      "transcript": "Das ist genau mein Humor.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/surprised__phrase02.wav": {
+      "acting_prompt": "surprised",
+      "phrase_group": "phrase02",
+      "transcript": "Das ist genau mein Humor.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/whisper__phrase02.wav": {
+      "acting_prompt": "whisper",
+      "phrase_group": "phrase02",
+      "transcript": "Das ist genau mein Humor.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/amused__phrase03.wav": {
+      "acting_prompt": "amused",
+      "phrase_group": "phrase03",
+      "transcript": "Dort wird Ihnen geholfen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/angry__phrase03.wav": {
+      "acting_prompt": "angry",
+      "phrase_group": "phrase03",
+      "transcript": "Dort wird Ihnen geholfen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/disgusted__phrase03.wav": {
+      "acting_prompt": "disgusted",
+      "phrase_group": "phrase03",
+      "transcript": "Dort wird Ihnen geholfen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/neutral__phrase03.wav": {
+      "acting_prompt": "neutral",
+      "phrase_group": "phrase03",
+      "transcript": "Dort wird Ihnen geholfen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/sleepy__phrase03.wav": {
+      "acting_prompt": "sleepy",
+      "phrase_group": "phrase03",
+      "transcript": "Dort wird Ihnen geholfen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/surprised__phrase03.wav": {
+      "acting_prompt": "surprised",
+      "phrase_group": "phrase03",
+      "transcript": "Dort wird Ihnen geholfen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    },
+    "audio/whisper__phrase03.wav": {
+      "acting_prompt": "whisper",
+      "phrase_group": "phrase03",
+      "transcript": "Dort wird Ihnen geholfen.",
+      "language": "de",
+      "speaker_group": "Thorsten-Mueller-single-speaker",
+      "reference_basis": "recording dataset prompt; not verified internal emotion"
+    }
+  }
+}

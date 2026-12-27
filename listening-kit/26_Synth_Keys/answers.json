@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "pack": "26_Synth_Keys",
+  "checked_by": "Lumen",
+  "note": "Nominal sounding pitches checked against the WAV spectrum independent of Ears. Source octave numbering varies by instrument/patch; pitches are targets, not measured instantaneous F0. Vibrato, detuning, and harmonics can shift measured pitch. Ambiguous Clavisynth samples and unpitched material deliberately omitted.",
+  "answers": {
+    "audio/fm_piano__FMPiano_C2_vl2.wav": {
+      "note_hz": 65.41,
+      "note": "C2",
+      "source_note": "C2",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        65.3,
+        327.4,
+        196.8,
+        131.0,
+        589.5
+      ],
+      "autocorrelation_candidate_hz": 65.6
+    },
+    "audio/fm_piano__FMPiano_C4_vl2.wav": {
+      "note_hz": 261.63,
+      "note": "C4",
+      "source_note": "C4",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        261.5,
+        785.8,
+        1308.7,
+        523.7,
+        1833.1
+      ],
+      "autocorrelation_candidate_hz": 262.3
+    },
+    "audio/fm_piano__FMPiano_E5_vl2.wav": {
+      "note_hz": 659.26,
+      "note": "E5",
+      "source_note": "E5",
+      "octave_offset": 0,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        659.1,
+        1979.5,
+        3297.6,
+        1319.3,
+        655.4
+      ],
+      "autocorrelation_candidate_hz": 666.7
+    },
+    "audio/piano_1__Piano_1_C2_vl2.wav": {
+      "note_hz": 130.81,
+      "note": "C3",
+      "source_note": "C2",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        130.7,
+        392.2,
+        261.6,
+        653.8,
+        915.4
+      ],
+      "autocorrelation_candidate_hz": 131.1
+    },
+    "audio/piano_1__Piano_1_C4_vl2.wav": {
+      "note_hz": 523.25,
+      "note": "C5",
+      "source_note": "C4",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        523.1,
+        1569.3,
+        1046.3,
+        2615.5,
+        526.7
+      ],
+      "autocorrelation_candidate_hz": 516.1
+    },
+    "audio/piano_1__Piano_1_E5_vl2.wav": {
+      "note_hz": 1318.51,
+      "note": "E6",
+      "source_note": "E5",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        1318.5,
+        3955.4,
+        2637.0,
+        1321.9,
+        1314.9
+      ],
+      "autocorrelation_candidate_hz": 1333.3
+    }
+  }
+}

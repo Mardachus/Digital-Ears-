@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "pack": "22_Percussion",
+  "checked_by": "Lumen",
+  "note": "Nominal sounding pitches checked against the WAV spectrum independent of Ears. Source octave numbering varies by instrument/patch; pitches are targets, not measured instantaneous F0. Vibrato, detuning, and harmonics can shift measured pitch. Ambiguous Clavisynth samples and unpitched material deliberately omitted.",
+  "answers": {
+    "audio/glockenspiel__glock_medium_C5.wav": {
+      "note_hz": 1046.5,
+      "note": "C6",
+      "source_note": "C5",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        1053.7,
+        3096.7,
+        1050.0,
+        3705.1,
+        1057.3
+      ],
+      "autocorrelation_candidate_hz": 1142.9
+    },
+    "audio/xylophone__Xylo_Medium_C4_ff_01_far.wav": {
+      "note_hz": 523.25,
+      "note": "C5",
+      "source_note": "C4",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        527.0,
+        3508.7,
+        3503.9,
+        3499.4,
+        3496.2
+      ],
+      "autocorrelation_candidate_hz": 592.6
+    }
+  }
+}

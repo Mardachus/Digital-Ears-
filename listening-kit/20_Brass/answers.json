@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "pack": "20_Brass",
+  "checked_by": "Lumen",
+  "note": "Nominal sounding pitches checked against the WAV spectrum independent of Ears. Source octave numbering varies by instrument/patch; pitches are targets, not measured instantaneous F0. Vibrato, detuning, and harmonics can shift measured pitch. Ambiguous Clavisynth samples and unpitched material deliberately omitted.",
+  "answers": {
+    "audio/trumpet_sustain__Sum_SHTrumpet_sus_A4_v1_rr1.wav": {
+      "note_hz": 880.0,
+      "note": "A5",
+      "source_note": "A4",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        879.6,
+        887.1,
+        874.4,
+        1753.9,
+        1761.1
+      ],
+      "autocorrelation_candidate_hz": 888.9
+    },
+    "audio/trumpet_staccato__Sum_SHTrumpet_stac_A4_v1_rr1.wav": {
+      "note_hz": 880.0,
+      "note": "A5",
+      "source_note": "A4",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        876.8,
+        1757.2,
+        881.2,
+        1760.7,
+        867.6
+      ],
+      "autocorrelation_candidate_hz": 888.9
+    },
+    "audio/trumpet_sustain__Sum_SHTrumpet_sus_C3_v1_rr1.wav": {
+      "note_hz": 261.63,
+      "note": "C4",
+      "source_note": "C3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        260.3,
+        520.4,
+        1037.4,
+        780.0,
+        1042.4
+      ],
+      "autocorrelation_candidate_hz": 258.1
+    },
+    "audio/french_horn_sustain__MOHorn_sus_C3_v1_1.wav": {
+      "note_hz": 261.63,
+      "note": "C4",
+      "source_note": "C3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        522.8,
+        261.5,
+        518.2,
+        784.3,
+        527.0
+      ],
+      "autocorrelation_candidate_hz": 262.3
+    },
+    "audio/french_horn_staccato__MOHorn_stac_C3_v1_rr1.wav": {
+      "note_hz": 261.63,
+      "note": "C4",
+      "source_note": "C3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        524.5,
+        265.0,
+        260.7,
+        257.7,
+        789.2
+      ],
+      "autocorrelation_candidate_hz": 516.1
+    },
+    "audio/trombone_staccato__tenortbn_stac_Asharp1_v1_rr1.wav": {
+      "note_hz": 116.54,
+      "note": "A#2",
+      "source_note": "A#1",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        348.0,
+        582.3,
+        118.5,
+        232.4,
+        465.7
+      ],
+      "autocorrelation_candidate_hz": 116.8
+    },
+    "audio/trombone_sustain__tenortbn_sus_C3_v1_1.wav": {
+      "note_hz": 261.63,
+      "note": "C4",
+      "source_note": "C3",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        261.6,
+        784.9,
+        523.3,
+        1046.5,
+        26.6
+      ],
+      "autocorrelation_candidate_hz": 262.3
+    },
+    "audio/tuba_staccato__Tuba3_stac_Asharp0_v1_rr1_Sum.wav": {
+      "note_hz": 58.27,
+      "note": "A#1",
+      "source_note": "A#0",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        236.7,
+        350.0,
+        233.2,
+        116.6,
+        119.6
+      ],
+      "autocorrelation_candidate_hz": 58.4
+    },
+    "audio/tuba_staccato__Tuba3_stac_Asharp1_v1_rr1_Sum.wav": {
+      "note_hz": 116.54,
+      "note": "A#2",
+      "source_note": "A#1",
+      "octave_offset": 1,
+      "pitch_basis": "nominal equal-tempered A4=440 target; source note and independent spectral harmonic inspection",
+      "spectral_peaks_hz": [
+        113.2,
+        224.2,
+        120.1,
+        340.3,
+        230.3
+      ],
+      "autocorrelation_candidate_hz": 114.3
+    }
+  }
+}
