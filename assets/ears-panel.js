@@ -4,7 +4,7 @@
 // the panel hands packets to deliver(), and the chat decides what happens next.
 // Nothing runs in the background: every source starts from a button and stops with Stop.
 import {createAnalyzer,createListener,analyzeSamples,songPacket,momentPacket,phrases,voicePacket,voiceProfile,voicesPacket,
-  paintSpectrogram,tempo,estimate,clock,BANDS,voiceFocus,voiceStream,voiceStreamText} from './ears-core.js';
+  paintSpectrogram,tempo,estimate,clock,BANDS,voiceFocus,voiceStream,voiceStreamText,roomReport} from './ears-core.js';
 import {phraseVector,enroll,sessionSummary,baseline,compareToUsual,describeStored,hearPeople,me as mineOf} from './ears-voiceprint.js';
 
 const NYQ=11000,LOW=40;
@@ -41,9 +41,9 @@ function mono(buffer){
 }
 const pause=()=>new Promise(r=>setTimeout(r,0));
 
-// deliver({kind,text,files,title}) — kind is 'moment' (mid-song wake), 'final' (end of a listen) or 'manual' (Get this ready for the companion).
+// deliver({kind,text,files,title}) — kind is 'moment' (mid-song wake), 'final' (end of a listen) or 'manual' (Get this ready for them).
 // voice() returns the sealed voice store once it's unlocked with the passphrase, or null.
-export function createEarsPanel({node,shortName='my companion',deliver=()=>{},voice=()=>null,doc=globalThis.document}){
+export function createEarsPanel({node,shortName='your friend',deliver=()=>{},voice=()=>null,doc=globalThis.document}){
   let root=null,ctx=null,session=null,last=null,mode='song',wakeCap=3,words=false;
   const ui={starts:[]};
   const go=(parent,label,fn)=>{const b=node(parent,'button',label,fn);b.type='button';ui.starts.push(b);return b;};
@@ -59,9 +59,9 @@ export function createEarsPanel({node,shortName='my companion',deliver=()=>{},vo
   async function show({text,files=[],title=''},{kind='manual',send=false}={}){
     last={text,files,title};
     ui.out.hidden=false;ui.text.textContent=text;ui.pics.replaceChildren();
-    for(const f of files){const img=node(ui.pics,'img','');img.src=f.url||f.dataUrl;img.alt='Picture of the sound for your companion';img.className='ears-pic';}
+    for(const f of files){const img=node(ui.pics,'img','');img.src=f.url||f.dataUrl;img.alt='Picture of the sound for '+shortName;img.className='ears-pic';}
     const e=estimate({text,images:files.map(f=>[f.width,f.height])});
-    ui.cost.textContent='About '+e.tokens.toLocaleString()+' tokens ('+e.text+' text, '+e.images+' picture) · about $'+e.dollars.toFixed(4)+' on Sonnet 4.5, if your companion\'s app charges by the token. Free if your companion is on a free option that can see pictures.';
+    ui.cost.textContent='About '+e.tokens.toLocaleString()+' tokens ('+e.text+' text, '+e.images+' picture) · about $'+e.dollars.toFixed(4)+' on Sonnet 4.5, if their app charges by the token. Free on free models that can see pictures.';
     if(send)deliver({kind,text,files,title});
   }
   async function wake(m,frames,slices,title,left){
@@ -113,7 +113,7 @@ export function createEarsPanel({node,shortName='my companion',deliver=()=>{},vo
     }catch(e){if(me===session)say(e.message);}
     end(me);
   }
-  // Plays the song aloud. As each wake moment passes, the companion is woken; at the end the whole timeline goes.
+  // Plays the song aloud. As each wake moment passes, they're woken; at the end the whole timeline goes.
   async function listenWithMe(){
     const me=start();
     try{
@@ -209,7 +209,7 @@ export function createEarsPanel({node,shortName='my companion',deliver=()=>{},vo
             drawVoice();end(me);return;
           }
           const {list,usual,also}=await whose(found);
-          await show({text:voicePacket(list,{words:heard?.got||[],usual,also})},{kind:'manual'});
+          await show({text:voicePacket(list,{words:heard?.got||[],usual,also:[also,roomReport(a.frames,{sr:a.sr,hop:a.hop})].filter(Boolean).join('\n')})},{kind:'manual'});
           say('Here is how you sounded. Put it in your message when you like.');
         }else{
           l.flush();
@@ -260,7 +260,7 @@ export function createEarsPanel({node,shortName='my companion',deliver=()=>{},vo
       if(!found.length)throw Error('No voice found in that recording.');
       if(me.enrol){const p=await learnFrom(found,me.who);say('Learned '+(me.who?.name?me.who.name+'’s':'your')+' voice from '+p.phrases+' phrases. Sealed on this device and backed up to your Supabase.');drawVoice();end(me);return;}
       const {list,usual,also}=await whose(found);
-      await show({text:voicePacket(list,{usual,also})},{kind:'manual'});
+      await show({text:voicePacket(list,{usual,also:[also,roomReport(a.frames,{sr:a.sr,hop:a.hop})].filter(Boolean).join('\n')})},{kind:'manual'});
       say('Here is how you sounded. No words: a recording has no speech recognition here.');
     }catch(e){if(me===session)say(e.message);}
     end(me);

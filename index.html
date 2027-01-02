@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Ears for Companions</title>
+<title>Digital Ears</title>
 <link rel="stylesheet" href="assets/ears.css">
 <script src="config.js"></script>
 </head>
@@ -12,13 +12,13 @@
 <main>
 <header>
   <h1>Ears</h1>
-  <p class="lede">A hearing sense for <span data-companion>my companion</span>. Play a song, talk, or share a tab, and Ears turns the sound into a picture and a few honest words your companion can read.</p>
+  <p class="lede">A hearing sense for a digital mind you talk with. Play a song, talk, or share a tab, and Ears turns the sound into a picture and a few honest words <span data-companion>your friend</span> can read.</p>
 </header>
 
 <details class="card" open>
   <summary>Who's listening</summary>
   <form id="names">
-    <label>Your companion's name <input id="companion" maxlength="40" placeholder="e.g. Sol"></label>
+    <label>Their name <input id="companion" maxlength="40" placeholder="e.g. Sol"></label>
     <label>Your name, as they call you <input id="human" maxlength="40" placeholder="e.g. Sam"></label>
     <button class="gold">Save names</button> <small id="names-note" role="status"></small>
   </form>
@@ -56,8 +56,8 @@
 <section id="ears" class="card"></section>
 
 <section id="tray" class="card">
-  <h2>Ready to send to <span data-companion>my companion</span></h2>
-  <p id="tray-empty"><small>When Ears has something for <span data-companion>my companion</span>, it waits here. Copy the words and download the picture, then send both to them in your usual chat, like a message and a photo.</small></p>
+  <h2>Ready to send to <span data-companion>your friend</span></h2>
+  <p id="tray-empty"><small>When Ears has something for <span data-companion>your friend</span>, it waits here. Copy the words and download the picture, then send both to them in your usual chat, like a message and a photo.</small></p>
   <div id="tray-list"></div>
 </section>
 

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {analyzeSamples,createAnalyzer,createListener,songPacket,momentPacket,phrases,voicePacket,voiceProfile,describeVoice,voicesPacket,
-  paintSpectrogram,parseLyrics,estimate,keyOf,clock,BANDS} from '../assets/ears-core.js';
+  paintSpectrogram,parseLyrics,estimate,keyOf,clock,BANDS,SURPRISE_STRIP} from '../assets/ears-core.js';
 import {song,voice} from './ears-synth.mjs';
 
 const r=analyzeSamples(song(),44100);
@@ -19,7 +19,7 @@ test('a whole song: tempo, home key and the big moments land where the music doe
   assert.ok(!kinds('drop').some(m=>m.t<18),'the build itself is not called a drop');
 });
 
-test('wake-ups are capped per song, spaced out, and only the strong moments wake the companion',()=>{
+test('wake-ups are capped per song, spaced out, and only the strong moments wake them',()=>{
   const l=createListener({sr:r.sr,hop:r.hop,cap:2,minGap:20});l.feed(r.frames);
   assert.ok(l.wakes.length<=2&&l.wakes.length>=1);
   for(let i=1;i<l.wakes.length;i++)assert.ok(l.wakes[i].t-l.wakes[i-1].t>=20);
@@ -56,7 +56,7 @@ test('lyrics: [m:ss] lines are pinned, the rest stay in order',()=>{
 
 test('spectrogram: low notes at the bottom, a loudness strip, gold lines at moments, bounded size',()=>{
   const img=paintSpectrogram(r.frames,{width:600,marks:[{t:20}]});
-  assert.equal(img.width,600);assert.equal(img.height,BANDS+36);assert.equal(img.data.length,600*img.height*4);
+  assert.equal(img.width,600);assert.equal(img.height,BANDS+36+SURPRISE_STRIP);assert.equal(img.data.length,600*img.height*4);
   const px=(x,y)=>Array.from(img.data.slice((y*img.width+x)*4,(y*img.width+x)*4+3));
   assert.deepEqual(px(img.xOf(20),5),[255,218,158]);
   const quiet=px(img.xOf(38),BANDS-20),loud=px(img.xOf(30),BANDS-20);
@@ -79,7 +79,7 @@ test('voice: phrases, pauses, rising questions, softness and a laugh, relative t
   assert.match(text,/\(voice, no words caught\)/);
 });
 
-test('voice samples: each is measured the same way so a companion can compare and choose',()=>{
+test('voice samples: each is measured the same way so they can compare and choose',()=>{
   const a=createAnalyzer(48000,{hop:256,voice:true});a.push(voice());
   const p=voiceProfile(a.frames);
   assert.ok(p.f0>180&&p.f0<230);assert.ok(p.pauses>=3);

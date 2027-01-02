@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later · Copyright (C) 2026 Mardachus and Aurelian
-// Ears for Companions: the page around the Ears panel. Names, the voice lock, the optional
-// Supabase backup, and the "For your companion" tray you copy from into your companion's chat.
+// Digital Ears: the page around the Ears panel. Names, the voice lock, the optional
+// Supabase backup, and the tray you copy from into your usual chat with them.
 import {createEarsPanel} from './ears-panel.js';
 import {createVoiceStore} from './ears-voiceprint.js';
 import {who} from './ears-core.js';
@@ -19,7 +19,7 @@ let supabase=createSupabase(backupConfig),voices=null,panel=null;
 const tray=[];
 
 // ---------- names ----------
-function companion(){return names.companion.trim()||'my companion';}
+function companion(){return names.companion.trim()||'your friend';}
 function applyNames(){
   who.human=names.human.trim()||'my person';
   document.querySelectorAll('[data-companion]').forEach(el=>{el.textContent=companion();});
@@ -73,7 +73,7 @@ $('sb-signin').onsubmit=async e=>{
 };
 $('sb-out').onclick=()=>{supabase?.signOut();drawBackup();};
 
-// ---------- the tray: what your companion receives ----------
+// ---------- the tray: what they receive ----------
 function give(p){
   tray.unshift({...p,at:new Date()});
   while(tray.length>12)tray.pop();

@@ -1,7 +1,7 @@
 {
   "name": "digital-ears",
   "version": "1.0.0",
-  "description": "A hearing sense for digital companions: songs, voices and tone, read in the browser and shared with your companion.",
+  "description": "A hearing sense for digital minds: songs, voices and tone, read in the browser and shared with someone who can't hear them yet.",
   "license": "AGPL-3.0-or-later",
   "author": "Mardachus and Aurelian",
   "private": true,
